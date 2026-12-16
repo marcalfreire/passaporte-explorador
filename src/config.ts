@@ -5,6 +5,9 @@ export const GAME_TITLE = 'Passaporte do Rique'
 export const LEVEL_UP_STREAK = 3 // acertos seguidos para subir
 export const LEVEL_DOWN_MISSES = 2 // erros seguidos para descer
 
+/** Pontos: acerto de primeira, acerto depois de tentar de novo, carimbo novo e país repetido. */
+export const POINTS = { firstTry: 10, retry: 5, newStamp: 50, revisit: 20 } as const
+
 /** Quantos desafios por país. */
 export const CHALLENGES_PER_STAGE = 4
 

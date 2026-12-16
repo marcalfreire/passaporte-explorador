@@ -63,3 +63,15 @@ describe('nível adaptativo', () => {
     expect(s.level).toBe(1)
   })
 })
+
+describe('pontos', () => {
+  it('progresso antigo sem pontos começa com 0, e pontos inválidos viram 0', () => {
+    const store = createMemoryStore()
+    store.set('progress:a', { completed: ['br'] })
+    expect(loadProgress('a', 1, store).points).toBe(0)
+    store.set('progress:b', { points: -5 })
+    expect(loadProgress('b', 1, store).points).toBe(0)
+    store.set('progress:c', { points: 120 })
+    expect(loadProgress('c', 1, store).points).toBe(120)
+  })
+})

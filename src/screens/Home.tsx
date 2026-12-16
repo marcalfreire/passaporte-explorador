@@ -61,7 +61,7 @@ export function Home() {
       </div>
 
       <p className="home-count">
-        🛂 {n} de {COUNTRIES.length} carimbos
+        🛂 {n} de {COUNTRIES.length} carimbos · ⭐ {progress.points} pontos
       </p>
     </main>
   )

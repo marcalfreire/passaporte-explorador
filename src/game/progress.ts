@@ -10,6 +10,8 @@ export interface Progress {
   /** Data (ISO) do primeiro carimbo de cada país. */
   stampDates: Record<string, string>
   playSeconds: number
+  /** Pontos ganhos (acertos e carimbos). */
+  points: number
   /** Último país visitado: onde o aviãozinho fica parado. */
   lastCountry: string | null
 }
@@ -28,6 +30,7 @@ export function emptyProgress(startLevel: Level = 1): Progress {
     completed: [],
     stampDates: {},
     playSeconds: 0,
+    points: 0,
     lastCountry: null,
   }
 }
@@ -44,6 +47,7 @@ export function loadProgress(playerId: string, startLevel: Level = 1, store: Key
     stats: { ...empty.stats, ...(saved.stats ?? {}) },
     completed: Array.isArray(saved.completed) ? saved.completed : [],
     stampDates: saved.stampDates ?? {},
+    points: typeof saved.points === 'number' && saved.points >= 0 ? saved.points : 0,
     version: 1,
   }
 }

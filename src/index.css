@@ -1484,3 +1484,14 @@ button {
   gap: 10px;
   flex-wrap: wrap;
 }
+.offline-ok {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--good);
+}
+.stamp-points {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #b45309;
+}

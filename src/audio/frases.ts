@@ -19,7 +19,6 @@ export const FRASES = {
   bandeiraFaltando: 'Essa bandeira ainda não está na coleção. Viaje até lá para descobrir!',
   passaporte: 'Seu passaporte! Cada país que você visita ganha um carimbo.',
   carimboFaltando: 'Esse carimbo ainda está esperando por você!',
-  vozesBaixadas: 'Pronto! Agora dá para jogar sem internet.',
   escolhaCor: 'Escolha uma cor primeiro.',
   bandeiraColecao: 'E a bandeira entrou na sua coleção.',
   testeVelocidade: 'Assim está bom?',

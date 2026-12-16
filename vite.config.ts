@@ -11,15 +11,18 @@ export default defineConfig({
       registerType: 'autoUpdate',
       injectRegister: 'auto',
       includeAssets: ['favicon.svg', 'icons/apple-touch-icon.png'],
+      manifestFilename: 'manifest.json',
       manifest: {
-        name: 'Passaporte do Rique',
+        id: './',
+        name: 'Passaporte do Explorador',
         short_name: 'Passaporte',
         description: 'Viaje pelo mundo com as bandeiras: matemática, inglês, geografia, ciências e lógica.',
         lang: 'pt-BR',
         start_url: '.',
         scope: '.',
-        display: 'standalone',
-        orientation: 'any',
+        display: 'fullscreen',
+        display_override: ['fullscreen', 'standalone'],
+        orientation: 'landscape',
         background_color: '#e0f2fe',
         theme_color: '#4ea8de',
         icons: [
@@ -29,25 +32,14 @@ export default defineConfig({
         ],
       },
       workbox: {
-        // App, bandeiras e a lista de falas vão no cache na primeira visita.
-        globPatterns: ['**/*.{js,css,html,svg,png,json}'],
-        // As vozes (~95 MB) não: entram no cache quando tocam ou pelo botão "Baixar vozes".
-        globIgnores: ['audio/**/*.mp3'],
+        // TUDO vai para o cache na instalação, inclusive as vozes (~95 MB em MP3):
+        // depois da primeira abertura com internet, o jogo funciona 100% offline.
+        globPatterns: ['**/*.{js,css,html,svg,png,json,mp3}'],
+        maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         clientsClaim: true,
         skipWaiting: true,
-        runtimeCaching: [
-          {
-            urlPattern: ({ url }) => url.pathname.includes('/audio/') && url.pathname.endsWith('.mp3'),
-            handler: 'CacheFirst',
-            options: {
-              cacheName: 'audio',
-              expiration: { maxEntries: 10000 },
-              cacheableResponse: { statuses: [200] },
-            },
-          },
-        ],
       },
     }),
   ],

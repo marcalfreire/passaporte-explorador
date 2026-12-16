@@ -226,7 +226,7 @@ function PlayerStats({ player }: { player: Player }) {
           {player.avatar} {player.name}
         </h3>
         <span className="muted">
-          ⏱️ {formatTime(progress.playSeconds)} · 🛂 {progress.completed.length}/{COUNTRIES.length} países · ✅{' '}
+          ⏱️ {formatTime(progress.playSeconds)} · ⭐ {progress.points} pontos · 🛂 {progress.completed.length}/{COUNTRIES.length} países · ✅{' '}
           {total.c} acertos · 🔁 {total.w} tentativas erradas
         </span>
       </header>

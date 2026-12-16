@@ -1,3 +1,4 @@
+import { POINTS } from '../config'
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import type { Continent } from '../data/types'
 import { applyAttempt, type Level, type Subject } from './levels'
@@ -116,6 +117,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
       const stat = p.stats[subject]
       return {
         ...p,
+        points: p.points + (correct ? (firstTry ? POINTS.firstTry : POINTS.retry) : 0),
         levels: { ...p.levels, [subject]: applyAttempt(p.levels[subject], correct, firstTry) },
         stats: {
           ...p.stats,
@@ -129,6 +131,7 @@ export function GameProvider({ children }: { children: ReactNode }) {
     setProgress((p) => ({
       ...p,
       lastCountry: code,
+      points: p.points + (p.completed.includes(code) ? POINTS.revisit : POINTS.newStamp),
       completed: p.completed.includes(code) ? p.completed : [...p.completed, code],
       stampDates: p.stampDates[code] ? p.stampDates : { ...p.stampDates, [code]: new Date().toISOString() },
     }))

@@ -138,6 +138,7 @@ export function CountryStage({ code }: { code: string }) {
             <span className="stamp-name">{country.name.pt.toUpperCase()}</span>
             <span className="stamp-date">{progress.stampDates[code] ? new Date(progress.stampDates[code]).toLocaleDateString('pt-BR') : ''}</span>
           </div>
+          <p className="stamp-points">⭐ {progress.points} pontos</p>
           <div className="prompt-row">
             <SpeakButton say={[pt(sabiaQue(country))]} />
             <p className="fact">💡 {country.flag.fact}</p>
