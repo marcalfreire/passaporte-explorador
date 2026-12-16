@@ -7,6 +7,35 @@ no passaporte e a bandeira na coleção.
 Funciona no navegador, sem servidor, sem anúncios e sem coletar dados. O progresso fica salvo
 no próprio aparelho.
 
+**Jogar:** https://marcalfreire.github.io/passaporte-explorador/
+
+No tablet, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** (ou "Instalar app"):
+o jogo abre como um aplicativo, em tela cheia. Depois da primeira visita, o jogo e as bandeiras
+funcionam sem internet. Para as vozes também funcionarem offline, abra a **Área dos Pais →
+Jogar sem internet → Baixar vozes** (uns 95 MB, use o Wi-Fi).
+
+## Telas
+
+- **Mapa**: continentes e países; o aviãozinho voa até o país escolhido.
+- **Fase do país**: 4 desafios de matérias diferentes. No fim, carimbo e bandeira na coleção.
+- **Minha Coleção**: as bandeiras conquistadas; as que faltam aparecem em sombra, sem cor.
+- **Passaporte**: um carimbo por país, com a data.
+- **Área dos Pais** (conta de multiplicação): voz, acertos e erros por matéria, nível, países,
+  tempo jogado, zerar progresso, apagar jogador e baixar as vozes.
+
+## Desafios
+
+| Matéria | Nível 1 | Nível 2 | Nível 3 |
+| --- | --- | --- | --- |
+| 🔢 Matemática | contar até 20, comparar, formas | somar e subtrair até 50, quanto falta | multiplicação, divisão, 2 etapas |
+| 🔤 Inglês | cores (ouvir e ler) | números até 20, animais, comidas | frases ("The flag is red and white") |
+| 🌎 Geografia | qual bandeira, continente, tocar no continente | vizinhos, mesmo continente, tocar no país | capitais, vizinhos, tocar no país (mesmo continente) |
+| 🔬 Ciências e cultura | animal, comida, monumento | onde vive / de onde é | onde fica cada coisa |
+| 🧩 Lógica e arte | sequências, pintar copiando, quebra-cabeça 2×2, achar o erro | pintar de memória, quebra-cabeça 2×3, erro sutil | pintar sem espiar, 3×3, achar a única certa |
+
+Cada matéria sobe de nível depois de 3 acertos de primeira seguidos e desce depois de 2 erros
+seguidos (`src/config.ts`).
+
 ## Jogadores e voz
 
 - Ao abrir, o jogo pergunta **quem vai jogar**. Cada jogador tem nome, bichinho, nível inicial
@@ -91,7 +120,11 @@ liberam a voz depois do primeiro toque.
    - `shapes`: formas geométricas que aparecem (círculo, cruz, estrela, triângulo...).
    - `geo`: latitude e longitude aproximadas do centro do país (posição do alfinete no mapa).
 2. Em `src/data/flagAssets.ts`, adicione os dois `import` da bandeira e as entradas nos mapas.
-3. Rode `npm test`. Os desafios do país novo são gerados automaticamente.
+3. Opcional: em `src/data/paintLayouts.ts`, desenhe a bandeira em partes para o desafio de pintar;
+   em `src/data/flagVariants.ts`, diga se ela muda quando espelhada ou virada.
+4. Grave as falas novas: `npm run falas` e `python scripts/gerar_audios.py`.
+5. Rode `npm test`. Os desafios do país novo são gerados automaticamente, e um teste confere
+   os dados da bandeira (cores, vizinhos, desenho para pintar).
 
 ## Como adicionar um desafio
 
@@ -103,19 +136,30 @@ necessário. Para criar um novo:
 1. Escreva a função no arquivo da matéria (veja os exemplos existentes).
 2. Narre tudo: `prompt`, `hint` e `explain` são listas de falas (`pt('...')` ou `en('...')`).
 3. Coloque a função na tabela do nível certo no fim do arquivo.
-4. Rode `npm test`: o teste confere, para todos os países e níveis, que a resposta está entre as opções.
+4. Para um tipo de tela novo (como pintar ou quebra-cabeça), crie o tipo em `src/challenges/types.ts`
+   e o componente em `src/components/challenges/`, e ligue os dois em `ChallengeView.tsx`.
+5. Grave as falas: `npm run falas` e `python scripts/gerar_audios.py`.
+6. Rode `npm test`: o teste confere, para todos os países e níveis, que existe exatamente uma resposta certa.
+
+Para ver um desafio direto no `npm run dev`, abra `http://localhost:5173/#desafio=logic:paint:br:2`
+(matéria:tipo:país:nível; o botão "Próximo" sorteia outro).
 
 ## Estrutura
 
 ```
 src/
-  config.ts          nome do jogador, regras de nível, países liberados
-  data/              países, continentes (mapa), vocabulário, bandeiras
-  challenges/        geradores de desafio por matéria
-  game/              estado do jogo, níveis adaptativos, progresso
-  lib/               storage (localStorage), narração, confete
-  components/        peças de interface
-  screens/           telas (início, mapa, fase do país...)
+  config.ts          nome do jogo, regras de nível, países liberados, nomes gravados
+  audio/             frases das telas e divisão das frases em pedaços gravados
+  data/              países, continentes (mapa), vocabulário, bandeiras, desenhos para pintar
+  challenges/        geradores de desafio por matéria (interactive.ts: pintar, quebra-cabeça, mapa)
+  game/              estado do jogo, jogadores, níveis adaptativos, progresso
+  lib/               storage (localStorage), narração (MP3 + voz do aparelho), confete
+  components/        peças de interface e uma tela por tipo de desafio
+  screens/           telas (início, mapa, fase, coleção, passaporte, área dos pais)
+scripts/
+  extrair_falas.ts   gera public/audio/falas.json (npm run falas)
+  gerar_audios.py    grava os MP3 com edge-tts
+public/audio/        falas.json e os MP3 (pt/ e en/)
 ```
 
 Bandeiras: [flag-icons](https://github.com/lipis/flag-icons) (licença MIT).

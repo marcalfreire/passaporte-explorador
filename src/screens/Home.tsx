@@ -23,6 +23,9 @@ export function Home() {
         <button type="button" className="parents-link" onClick={() => go({ name: 'players' })}>
           🔄 Trocar jogador
         </button>
+        <button type="button" className="parents-link" onClick={() => go({ name: 'parents', back: { name: 'home' } })}>
+          ⚙️ Área dos Pais
+        </button>
       </div>
       <div className="home-plane">
         <Plane size={130} angle={-12} />
@@ -47,6 +50,15 @@ export function Home() {
       >
         ✈️ Viajar!
       </button>
+
+      <div className="home-links">
+        <button type="button" className="big-btn home-link" onClick={() => go({ name: 'collection' })}>
+          🏳️ Coleção
+        </button>
+        <button type="button" className="big-btn home-link" onClick={() => go({ name: 'passport' })}>
+          🛂 Passaporte
+        </button>
+      </div>
 
       <p className="home-count">
         🛂 {n} de {COUNTRIES.length} carimbos

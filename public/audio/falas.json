@@ -470,6 +470,31 @@
   "idioma": "pt"
  },
  {
+  "id": "tela-colecao",
+  "texto": "Sua coleção de bandeiras! Toque numa bandeira para ouvir.",
+  "idioma": "pt"
+ },
+ {
+  "id": "tela-bandeiraFaltando",
+  "texto": "Essa bandeira ainda não está na coleção. Viaje até lá para descobrir!",
+  "idioma": "pt"
+ },
+ {
+  "id": "tela-passaporte",
+  "texto": "Seu passaporte! Cada país que você visita ganha um carimbo.",
+  "idioma": "pt"
+ },
+ {
+  "id": "tela-carimboFaltando",
+  "texto": "Esse carimbo ainda está esperando por você!",
+  "idioma": "pt"
+ },
+ {
+  "id": "tela-vozesBaixadas",
+  "texto": "Pronto! Agora dá para jogar sem internet.",
+  "idioma": "pt"
+ },
+ {
   "id": "tela-escolhaCor",
   "texto": "Escolha uma cor primeiro.",
   "idioma": "pt"
@@ -615,6 +640,16 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1owfvzo",
+  "texto": "de",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1d9znx7",
+  "texto": "bandeiras!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1lxmurm",
   "texto": "Brasil ainda está chegando. Logo, logo você vai poder visitar!",
   "idioma": "pt"
@@ -637,6 +672,11 @@
  {
   "id": "pt-18he69l",
   "texto": "estados e o Distrito Federal, e mostram o céu do Rio de Janeiro.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1ecxz4j",
+  "texto": "Carimbo do Brasil!",
   "idioma": "pt"
  },
  {
@@ -685,6 +725,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1k01vlf",
+  "texto": "Carimbo da Argentina!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-194nhqq",
   "texto": "Você ganhou o carimbo da Argentina!",
   "idioma": "pt"
@@ -725,6 +770,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1cdati4",
+  "texto": "Carimbo dos Estados Unidos!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1yjpc6l",
   "texto": "Você ganhou o carimbo dos Estados Unidos!",
   "idioma": "pt"
@@ -760,6 +810,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1asltz2",
+  "texto": "Carimbo do Canadá!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1sbz9d1",
   "texto": "Você ganhou o carimbo do Canadá!",
   "idioma": "pt"
@@ -787,6 +842,11 @@
  {
   "id": "pt-14afnfe",
   "texto": "Sabia que... No meio tem uma águia em cima de um cacto, comendo uma cobra!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-15o6h8h",
+  "texto": "Carimbo do México!",
   "idioma": "pt"
  },
  {
@@ -820,6 +880,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-179b1mm",
+  "texto": "Carimbo da Jamaica!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-182hgoj",
   "texto": "Você ganhou o carimbo da Jamaica!",
   "idioma": "pt"
@@ -847,6 +912,11 @@
  {
   "id": "pt-1kncbp3",
   "texto": "Sabia que... A bandeira da França é chamada de \"tricolor\", que quer dizer três cores.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-z42x8j",
+  "texto": "Carimbo da França!",
   "idioma": "pt"
  },
  {
@@ -880,6 +950,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-g3y0q4",
+  "texto": "Carimbo da Itália!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-tao1vv",
   "texto": "Você ganhou o carimbo da Itália!",
   "idioma": "pt"
@@ -907,6 +982,11 @@
  {
   "id": "pt-1qlnp3w",
   "texto": "Sabia que... As faixas são deitadas: preta em cima, vermelha no meio e amarela embaixo.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-18t4h57",
+  "texto": "Carimbo da Alemanha!",
   "idioma": "pt"
  },
  {
@@ -940,6 +1020,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-an58eu",
+  "texto": "Carimbo do Reino Unido!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-69111r",
   "texto": "Você ganhou o carimbo do Reino Unido!",
   "idioma": "pt"
@@ -967,6 +1052,11 @@
  {
   "id": "pt-1x91zjj",
   "texto": "Sabia que... O desenho amarelo é uma esfera armilar, um instrumento que os navegadores usavam.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-14mplic",
+  "texto": "Carimbo de Portugal!",
   "idioma": "pt"
  },
  {
@@ -1000,6 +1090,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-qwe4gc",
+  "texto": "Carimbo da Espanha!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1ar119x",
   "texto": "Você ganhou o carimbo da Espanha!",
   "idioma": "pt"
@@ -1027,6 +1122,11 @@
  {
   "id": "pt-1p9fds6",
   "texto": "Sabia que... A bandeira da Suíça é quadrada! Quase todas as outras são retângulos.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-hyfral",
+  "texto": "Carimbo da Suíça!",
   "idioma": "pt"
  },
  {
@@ -1060,6 +1160,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1bplkjz",
+  "texto": "Carimbo da Grécia!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-12sv3x0",
   "texto": "Você ganhou o carimbo da Grécia!",
   "idioma": "pt"
@@ -1087,6 +1192,11 @@
  {
   "id": "pt-k0slzr",
   "texto": "Sabia que... No meio tem uma águia dourada, a Águia de Saladino.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-117gfkk",
+  "texto": "Carimbo do Egito!",
   "idioma": "pt"
  },
  {
@@ -1125,6 +1235,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-soj2n5",
+  "texto": "Carimbo da África do Sul!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1olanqk",
   "texto": "Você ganhou o carimbo da África do Sul!",
   "idioma": "pt"
@@ -1152,6 +1267,11 @@
  {
   "id": "pt-145e25e",
   "texto": "Sabia que... No meio tem um escudo dos guerreiros Masai com duas lanças.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-2086lc",
+  "texto": "Carimbo do Quênia!",
   "idioma": "pt"
  },
  {
@@ -1185,6 +1305,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1nb6o8d",
+  "texto": "Carimbo da Nigéria!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-c4qsdw",
   "texto": "Você ganhou o carimbo da Nigéria!",
   "idioma": "pt"
@@ -1212,6 +1337,11 @@
  {
   "id": "pt-1x5vaj",
   "texto": "Sabia que... O círculo vermelho é o sol. O Japão é chamado de \"Terra do Sol Nascente\".",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-jhjnmt",
+  "texto": "Carimbo do Japão!",
   "idioma": "pt"
  },
  {
@@ -1250,6 +1380,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-yqld29",
+  "texto": "Carimbo da China!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1iuw8jk",
   "texto": "Você ganhou o carimbo da China!",
   "idioma": "pt"
@@ -1282,6 +1417,11 @@
  {
   "id": "pt-mtwil3",
   "texto": "desenhos de tracinhos pretos.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-d5904m",
+  "texto": "Carimbo da Coreia do Sul!",
   "idioma": "pt"
  },
  {
@@ -1320,6 +1460,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-283lwt",
+  "texto": "Carimbo da Índia!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-hnh7tk",
   "texto": "Você ganhou o carimbo da Índia!",
   "idioma": "pt"
@@ -1347,6 +1492,11 @@
  {
   "id": "pt-13b0k92",
   "texto": "Sabia que... Tem uma lua crescente e uma estrela branca.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-omc4th",
+  "texto": "Carimbo da Turquia!",
   "idioma": "pt"
  },
  {
@@ -1385,6 +1535,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-lv624e",
+  "texto": "Carimbo da Austrália!",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-11j8can",
   "texto": "Você ganhou o carimbo da Austrália!",
   "idioma": "pt"
@@ -1412,6 +1567,11 @@
  {
   "id": "pt-11lkgpt",
   "texto": "estrelas vermelhas também são do Cruzeiro do Sul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1uterzn",
+  "texto": "Carimbo da Nova Zelândia!",
   "idioma": "pt"
  },
  {
@@ -1512,11 +1672,6 @@
  {
   "id": "pt-1pgv8cm",
   "texto": "São",
-  "idioma": "pt"
- },
- {
-  "id": "pt-1d9znx7",
-  "texto": "bandeiras!",
   "idioma": "pt"
  },
  {

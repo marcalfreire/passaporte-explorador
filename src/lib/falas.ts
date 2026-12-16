@@ -63,9 +63,45 @@ function getPlayer(): HTMLAudioElement | null {
 }
 
 /** Toca um MP3. Resolve true se tocou até o fim, false se deu erro (arquivo faltando etc.). */
-export function playUrl(url: string, rate = 1): Promise<boolean> {
+// Os MP3 são baixados com fetch (e não direto pelo <audio>) para o service worker
+// guardá-los no cache: assim a narração funciona sem internet.
+const blobUrls = new Map<string, Promise<string | null>>()
+const MAX_BLOBS = 120
+
+function loadSrc(url: string): Promise<string | null> {
+  const hit = blobUrls.get(url)
+  if (hit) return hit
+  const p = fetch(url)
+    .then((r) => (r.ok ? r.blob() : null))
+    .then((b) => (b ? URL.createObjectURL(b) : null))
+    .catch(() => null)
+  blobUrls.set(url, p)
+  p.then((src) => {
+    if (!src) blobUrls.delete(url)
+  })
+  if (blobUrls.size > MAX_BLOBS) {
+    const [oldUrl, old] = blobUrls.entries().next().value!
+    blobUrls.delete(oldUrl)
+    old.then((src) => src && URL.revokeObjectURL(src))
+  }
+  return p
+}
+
+/** Começa a baixar os pedaços de uma frase antes de tocar, para não ter pausa entre eles. */
+export function prefetch(urls: string[]) {
+  for (const u of urls) void loadSrc(u)
+}
+
+/** Aumenta a cada stopAudio(): um play que ainda estava baixando desiste. */
+let playId = 0
+
+export async function playUrl(url: string, rate = 1): Promise<boolean> {
   const a = getPlayer()
-  if (!a) return Promise.resolve(false)
+  if (!a) return false
+  const my = playId
+  const src = await loadSrc(url)
+  if (my !== playId) return true
+  if (!src) return false
   return new Promise((resolve) => {
     const done = (ok: boolean) => {
       a.onended = null
@@ -79,14 +115,20 @@ export function playUrl(url: string, rate = 1): Promise<boolean> {
     a.onpause = () => {
       if (!a.ended) done(true)
     }
-    a.src = url
+    a.src = src
     a.playbackRate = rate
     a.play().catch(() => done(false))
   })
 }
 
 export function stopAudio() {
+  playId++
   if (player && !player.paused) player.pause()
+}
+
+/** Todas as falas (para baixar tudo e jogar sem internet). */
+export function allFalas(): Fala[] {
+  return [...byId.values()]
 }
 
 /** Som mudo de 0,1 s: tocado no primeiro toque para o tablet liberar o áudio. */

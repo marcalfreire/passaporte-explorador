@@ -2,10 +2,12 @@ import { useEffect, useState } from 'react'
 import { Caption } from './components/Caption'
 import { GameProvider, useGame } from './game/GameContext'
 import { setSpeechNames } from './lib/speech'
+import { Collection } from './screens/Collection'
 import { CountryStage } from './screens/CountryStage'
 import { Home } from './screens/Home'
 import { NewPlayer } from './screens/NewPlayer'
 import { ParentsArea } from './screens/ParentsArea'
+import { Passport } from './screens/Passport'
 import { PlayerSelect } from './screens/PlayerSelect'
 import { DevChallenge } from './screens/DevChallenge'
 import { Start } from './screens/Start'
@@ -25,6 +27,10 @@ function Router() {
   switch (screen.name) {
     case 'map':
       return <WorldMap key={screen.continent ?? 'world'} continent={screen.continent} />
+    case 'collection':
+      return <Collection />
+    case 'passport':
+      return <Passport />
     case 'stage':
       return <CountryStage key={screen.country} code={screen.country} />
     default:

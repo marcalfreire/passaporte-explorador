@@ -14,6 +14,8 @@ import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import {
   boasVindas,
+  carimboDe,
+  colecaoContagem,
   continenteAberto,
   FRASES,
   oi,
@@ -99,10 +101,12 @@ for (const name of NOMES_GRAVADOS) {
   for (const gen of ['o', 'a'] as const) for (const n of [0, 1, 2]) addSentence('pt', saudacao(name, gen, n))
 }
 for (const k of CONTINENTS) addSentence('pt', continenteAberto(k.name.pt, 5))
+addSentence('pt', colecaoContagem(3, 25))
 for (const c of COUNTRIES) {
   addSentence('pt', paisBloqueado(c))
   addSentence('pt', voandoPara(c))
   addSentence('pt', sabiaQue(c))
+  addSentence('pt', carimboDe(c))
   for (const name of NOMES_GRAVADOS) {
     addSentence('pt', parabens(c, name))
     for (const gen of ['o', 'a'] as const) for (const t of boasVindas(c, gen, name, 4)) addSentence('pt', t)

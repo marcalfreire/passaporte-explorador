@@ -33,7 +33,8 @@ interface GameApi {
   recordAttempt: (subject: Subject, correct: boolean, firstTry: boolean) => void
   completeCountry: (code: string) => void
   setLastCountry: (code: string) => void
-  resetProgress: () => void
+  /** Zera o progresso de um jogador (o atual, se não passar o id). */
+  resetProgress: (playerId?: string) => void
 }
 
 const GameCtx = createContext<GameApi | null>(null)
@@ -137,11 +138,15 @@ export function GameProvider({ children }: { children: ReactNode }) {
     setProgress((p) => ({ ...p, lastCountry: code }))
   }, [])
 
-  const resetProgress = useCallback(() => {
-    if (!player) return
-    clearProgress(player.id)
-    setProgress(emptyProgress(player.startLevel))
-  }, [player])
+  const resetProgress = useCallback(
+    (playerId?: string) => {
+      const id = playerId ?? player?.id
+      if (!id) return
+      clearProgress(id)
+      if (player && id === player.id) setProgress(emptyProgress(player.startLevel))
+    },
+    [player],
+  )
 
   const api = useMemo(
     () => ({

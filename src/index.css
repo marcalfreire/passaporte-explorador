@@ -143,7 +143,8 @@ button {
 }
 
 .flag-silhouette {
-  filter: brightness(0) opacity(0.18);
+  /* Sombra da bandeira: dá para ver o desenho (e tentar adivinhar), mas sem as cores. */
+  filter: grayscale(1) contrast(0.45) brightness(1.25) opacity(0.55);
   box-shadow: none;
 }
 
@@ -1263,4 +1264,223 @@ button {
 }
 .challenge-map .world-map {
   max-height: 56dvh;
+}
+
+/* ───────── Coleção ───────── */
+.collection-screen,
+.passport-screen {
+  gap: 14px;
+}
+.collection-group {
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 0 0 14px;
+  overflow: hidden;
+}
+.collection-continent {
+  margin: 0 0 12px;
+  padding: 8px 18px;
+  font-size: 1.2rem;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 14px;
+  padding: 0 14px;
+}
+.collection-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: none;
+  padding: 6px;
+  border-radius: 14px;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+}
+.collection-item:active {
+  transform: scale(0.96);
+}
+.collection-flag {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+.collection-missing .collection-flag {
+  outline: 3px dashed #94a3b8;
+  outline-offset: 2px;
+}
+.collection-name {
+  font-weight: 800;
+  font-size: 1rem;
+}
+.collection-missing .collection-name {
+  color: #94a3b8;
+  font-size: 1.3rem;
+}
+
+/* ───────── Passaporte ───────── */
+.passport-book {
+  background: #fdf6e3;
+  border: 3px solid #1e3a8a;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.passport-cover {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 20px;
+  background: #1e3a8a;
+  color: #fde68a;
+}
+.passport-avatar {
+  font-size: 2.6rem;
+}
+.passport-name {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+.passport-count {
+  margin: 0;
+  opacity: 0.85;
+  font-weight: 700;
+}
+.passport-pages {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+  gap: 22px;
+  padding: 22px;
+  justify-items: center;
+  background-image: repeating-linear-gradient(0deg, transparent 0 34px, rgba(30, 58, 138, 0.06) 34px 35px);
+}
+.passport-stamp,
+.stamp-empty {
+  width: 160px;
+  height: 160px;
+  border-width: 6px;
+  cursor: pointer;
+  font: inherit;
+}
+.passport-stamp .stamp-flag {
+  width: 72px;
+}
+.passport-stamp .stamp-name {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-align: center;
+  padding: 0 10px;
+}
+.passport-stamp .stamp-date {
+  font-size: 0.8rem;
+}
+.stamp-empty {
+  border: 4px dashed #cbd5e1;
+  color: #cbd5e1;
+  font-size: 3rem;
+  font-weight: 900;
+  background: transparent;
+  transform: none;
+}
+
+/* ───────── Início: atalhos ───────── */
+.home-links {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.home-link {
+  font-size: 1.3rem;
+  min-height: 72px;
+  padding: 0 26px;
+}
+
+/* ───────── Área dos Pais: estatísticas ───────── */
+.stats-card {
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+.stats-head h3 {
+  margin: 0 0 4px;
+  font-size: 1.3rem;
+}
+.stats-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+  font-size: 1rem;
+}
+.stats-table th,
+.stats-table td {
+  text-align: left;
+  padding: 6px 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+.stats-table th {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+}
+.stats-table td:nth-child(n + 2):nth-child(-n + 4) {
+  font-variant-numeric: tabular-nums;
+}
+.meter {
+  position: relative;
+  display: inline-block;
+  width: 120px;
+  height: 22px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+  vertical-align: middle;
+}
+.meter-wide {
+  width: min(420px, 100%);
+  height: 28px;
+}
+.meter-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: #4ade80;
+  border-radius: 999px;
+  transition: width 0.3s;
+}
+.meter-text {
+  position: relative;
+  display: block;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 800;
+  line-height: 22px;
+}
+.meter-wide .meter-text {
+  line-height: 28px;
+}
+.stats-flags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 6px 0 10px;
+}
+.stats-flag {
+  width: 44px;
+  border-radius: 3px;
+}
+.stats-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
 }

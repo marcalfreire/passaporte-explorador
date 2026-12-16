@@ -4,7 +4,7 @@
  * Se o aparelho não tiver voz nenhuma, tudo vira no-op silencioso.
  */
 import { splitForAudio, type Idioma } from '../audio/split'
-import { audioUrl, findName, findNumber, findText, falasCarregadas, getFala, playUrl, stopAudio, type Fala } from './falas'
+import { audioUrl, findName, findNumber, findText, falasCarregadas, getFala, playUrl, prefetch, stopAudio, type Fala } from './falas'
 import { storage } from './storage'
 
 export type Lang = 'pt-BR' | 'en-US'
@@ -48,10 +48,13 @@ const synth: SpeechSynthesis | undefined =
 let voices: SpeechSynthesisVoice[] = []
 const listeners = new Set<() => void>()
 
+/** Lê as vozes do aparelho; só avisa os ouvintes quando a lista muda de verdade. */
 function loadVoices() {
   if (!synth) return
-  voices = synth.getVoices()
-  listeners.forEach((fn) => fn())
+  const next = synth.getVoices()
+  const changed = next.length !== voices.length || next.some((v, i) => v.voiceURI !== voices[i]?.voiceURI)
+  voices = next
+  if (changed) listeners.forEach((fn) => fn())
 }
 
 if (synth) {
@@ -199,7 +202,10 @@ export async function speak(parts: Utterance | Utterance[]): Promise<void> {
     if (my !== token) return
     setCaption(part)
     const clips = recorded && falasCarregadas() ? clipsFor(part) : null
-    if (clips) for (const f of clips) await playFala(f, my)
+    if (clips) {
+      prefetch(clips.map(audioUrl))
+      for (const f of clips) await playFala(f, my)
+    }
     else await ttsOne(part, my)
   }
   if (my === token) setCaption(null)

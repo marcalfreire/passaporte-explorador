@@ -15,6 +15,11 @@ export const FRASES = {
   escolhaContinente: 'Escolha um continente no mapa!',
   toqueContinente: 'Toque num continente para ver os países!',
   toqueBandeira: 'Toque numa bandeira para voar até lá!',
+  colecao: 'Sua coleção de bandeiras! Toque numa bandeira para ouvir.',
+  bandeiraFaltando: 'Essa bandeira ainda não está na coleção. Viaje até lá para descobrir!',
+  passaporte: 'Seu passaporte! Cada país que você visita ganha um carimbo.',
+  carimboFaltando: 'Esse carimbo ainda está esperando por você!',
+  vozesBaixadas: 'Pronto! Agora dá para jogar sem internet.',
   escolhaCor: 'Escolha uma cor primeiro.',
   bandeiraColecao: 'E a bandeira entrou na sua coleção.',
   testeVelocidade: 'Assim está bom?',
@@ -51,3 +56,6 @@ export function boasVindas(c: Country, gen: Genero, name: string, desafios: numb
 
 export const parabens = (c: Country, name: string) => `Parabéns, ${name}! Você ganhou o carimbo ${c.of}!`
 export const sabiaQue = (c: Country) => `Sabia que... ${c.flag.fact}`
+
+export const colecaoContagem = (n: number, total: number) => `Você já tem ${n} de ${total} bandeiras!`
+export const carimboDe = (c: Country) => `Carimbo ${c.of}!`

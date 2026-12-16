@@ -2,7 +2,13 @@ import { FRASES } from '../audio/frases'
 import { useEffect, useState } from 'react'
 import { ParentGate } from '../components/ParentGate'
 import { TopBar } from '../components/TopBar'
+import { Flag } from '../components/Flag'
+import { COUNTRIES } from '../data/countries'
 import { useGame, type Screen } from '../game/GameContext'
+import { SUBJECTS, SUBJECT_ICONS, SUBJECT_NAMES } from '../game/levels'
+import type { Player } from '../game/players'
+import { loadProgress } from '../game/progress'
+import { OfflinePanel } from './OfflinePanel'
 import {
   en,
   getVoiceSettings,
@@ -32,7 +38,7 @@ const PITCHES = [
 ]
 
 export function ParentsArea({ back }: { back?: Screen }) {
-  const { go, players, removePlayer } = useGame()
+  const { go, players } = useGame()
   const [unlocked, setUnlocked] = useState(false)
   const leave = () => go(back ?? { name: 'players' })
 
@@ -109,26 +115,12 @@ export function ParentsArea({ back }: { back?: Screen }) {
       <section className="panel">
         <h2>👥 Jogadores</h2>
         {players.length === 0 && <p>Nenhum jogador ainda.</p>}
-        <ul className="player-list">
-          {players.map((p) => (
-            <li key={p.id}>
-              <span>
-                {p.avatar} {p.name}
-              </span>
-              <button
-                type="button"
-                className="danger-btn"
-                onClick={() => {
-                  if (window.confirm(`Apagar ${p.name} e todo o progresso? Não dá para desfazer.`)) removePlayer(p.id)
-                }}
-              >
-                Apagar
-              </button>
-            </li>
-          ))}
-        </ul>
-        <p className="muted">Estatísticas por matéria chegam na próxima entrega.</p>
+        {players.map((p) => (
+          <PlayerStats key={p.id} player={p} />
+        ))}
       </section>
+
+      <OfflinePanel />
     </main>
   )
 }
@@ -204,4 +196,113 @@ function SettingButtons({
       </div>
     </div>
   )
+}
+
+function formatTime(seconds: number): string {
+  const min = Math.round(seconds / 60)
+  if (min < 60) return `${min} min`
+  return `${Math.floor(min / 60)} h ${min % 60} min`
+}
+
+const LEVEL_LABEL = { 1: '🌱 1', 2: '🚀 2', 3: '🏆 3' } as const
+
+/** Acertos, erros e nível por matéria, países e tempo de um jogador. */
+function PlayerStats({ player }: { player: Player }) {
+  const game = useGame()
+  const [version, setVersion] = useState(0)
+  const isCurrent = game.player?.id === player.id
+  // O jogador atual vem da memória; os outros, do armazenamento (relido depois de zerar).
+  const progress = isCurrent ? game.progress : readProgress(player, version)
+
+  const total = SUBJECTS.reduce(
+    (acc, s) => ({ c: acc.c + progress.stats[s].correct, w: acc.w + progress.stats[s].wrong }),
+    { c: 0, w: 0 },
+  )
+
+  return (
+    <article className="stats-card">
+      <header className="stats-head">
+        <h3>
+          {player.avatar} {player.name}
+        </h3>
+        <span className="muted">
+          ⏱️ {formatTime(progress.playSeconds)} · 🛂 {progress.completed.length}/{COUNTRIES.length} países · ✅{' '}
+          {total.c} acertos · 🔁 {total.w} tentativas erradas
+        </span>
+      </header>
+      <table className="stats-table">
+        <thead>
+          <tr>
+            <th>Matéria</th>
+            <th>Nível</th>
+            <th>Acertos</th>
+            <th>Erros</th>
+            <th>Aproveitamento</th>
+          </tr>
+        </thead>
+        <tbody>
+          {SUBJECTS.map((s) => {
+            const st = progress.stats[s]
+            const all = st.correct + st.wrong
+            const pct = all ? Math.round((st.correct / all) * 100) : null
+            return (
+              <tr key={s}>
+                <td>
+                  {SUBJECT_ICONS[s]} {SUBJECT_NAMES[s]}
+                </td>
+                <td>{LEVEL_LABEL[progress.levels[s].level]}</td>
+                <td>{st.correct}</td>
+                <td>{st.wrong}</td>
+                <td>
+                  {pct === null ? (
+                    '—'
+                  ) : (
+                    <span className="meter" aria-label={`${pct}%`}>
+                      <span className="meter-fill" style={{ width: `${pct}%` }} />
+                      <span className="meter-text">{pct}%</span>
+                    </span>
+                  )}
+                </td>
+              </tr>
+            )
+          })}
+        </tbody>
+      </table>
+      {progress.completed.length > 0 && (
+        <div className="stats-flags" aria-label="Países concluídos">
+          {progress.completed.map((code) => (
+            <Flag key={code} code={code} className="stats-flag" />
+          ))}
+        </div>
+      )}
+      <div className="stats-actions">
+        <button
+          type="button"
+          className="danger-btn"
+          onClick={() => {
+            if (window.confirm(`Zerar o progresso de ${player.name}? Carimbos, coleção e níveis voltam ao começo.`)) {
+              game.resetProgress(player.id)
+              setVersion((v) => v + 1)
+            }
+          }}
+        >
+          Zerar progresso
+        </button>
+        <button
+          type="button"
+          className="danger-btn"
+          onClick={() => {
+            if (window.confirm(`Apagar ${player.name} e todo o progresso? Não dá para desfazer.`)) game.removePlayer(player.id)
+          }}
+        >
+          Apagar jogador
+        </button>
+      </div>
+    </article>
+  )
+}
+
+function readProgress(player: Player, version: number) {
+  void version
+  return loadProgress(player.id, player.startLevel)
 }
