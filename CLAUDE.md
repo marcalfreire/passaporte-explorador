@@ -1,6 +1,6 @@
 # Passaporte do Explorador Rique — convenções
 
-Jogo educativo web para uma criança de 6 anos (Henrique, "Rique") com hiperfoco em bandeiras.
+Jogo educativo web para uma criança de 6 anos ("Rique") com hiperfoco em bandeiras.
 As bandeiras são a motivação; o conteúdo é matemática, inglês, geografia, ciências/cultura e lógica.
 
 ## Stack
