@@ -1,0 +1,34 @@
+# Passaporte do Explorador Rique — convenções
+
+Jogo educativo web para uma criança de 6 anos (Henrique, "Rique") com hiperfoco em bandeiras.
+As bandeiras são a motivação; o conteúdo é matemática, inglês, geografia, ciências/cultura e lógica.
+
+## Stack
+- Vite + React + TypeScript, sem backend e sem router (a tela atual é estado em `GameContext`).
+- Bandeiras: SVGs do pacote `flag-icons`, importados um a um em `src/data/flagAssets.ts`.
+  **Nunca use emoji de bandeira** (não aparecem no Windows).
+- Narração: Web Speech API via `src/lib/speech.ts` (`speak`, `pt()`, `en()`).
+- Progresso: sempre via `src/game/progress.ts` → `src/lib/storage.ts`. Nunca acesse `localStorage` direto.
+- Testes: Vitest (`npm test`).
+
+## Regras do produto (não quebrar)
+- Interface em pt-BR; só os desafios de inglês falam inglês (`en()`).
+- **Toda** pergunta e **todo** feedback são narrados. Todo texto de opção que a criança precisaria ler tem `say`.
+- Erro nunca pune: sem vidas, sem tempo, sem som de erro. Incentivo + dica + nova tentativa.
+- Botões grandes (≥ 64 px), pouco texto, confete no acerto.
+- Sem anúncios, links externos, coleta de dados, chat, ou qualquer requisição de rede em runtime.
+- Nome do jogador vem de `PLAYER_NAME` em `src/config.ts`.
+
+## Dados primeiro
+- `src/data/countries.ts` é a fonte única de verdade. Desafios são **gerados** a partir dos dados.
+- Dados de bandeira precisam ser conferidos com o SVG. Use `countableStripes: false` /
+  `simpleColors: false` quando a contagem for ambígua para uma criança, em vez de chutar.
+- Geradores (`src/challenges/*.ts`) são funções puras `(ctx) => Challenge | null`.
+  Retorne `null` quando o país não tiver o dado necessário; não invente.
+  Use sempre o `rng` recebido (determinismo nos testes), nunca `Math.random` dentro de geradores.
+- Cada desafio precisa ter exatamente uma resposta correta entre as opções.
+
+## Estilo de código
+- Componentes em `src/components`, telas em `src/screens`, lógica pura em `src/game` e `src/challenges`.
+- Textos em português nos comentários e na UI; identificadores em inglês.
+- Rode `npx tsc -b`, `npm run lint` e `npm test` antes de commitar.
