@@ -1,6 +1,5 @@
-/** Nome do explorador, usado nas falas e na tela inicial. */
-export const PLAYER_NAME = 'Rique'
-export const GAME_TITLE = `Passaporte do Explorador ${PLAYER_NAME}`
+/** Nome do jogo (cada jogador tem o seu passaporte: "Passaporte da Ana" etc.). */
+export const GAME_TITLE = 'Passaporte do Rique'
 
 /** Dificuldade adaptativa. */
 export const LEVEL_UP_STREAK = 3 // acertos seguidos para subir

@@ -17,7 +17,10 @@ As bandeiras são a motivação; o conteúdo é matemática, inglês, geografia,
 - Erro nunca pune: sem vidas, sem tempo, sem som de erro. Incentivo + dica + nova tentativa.
 - Botões grandes (≥ 64 px), pouco texto, confete no acerto.
 - Sem anúncios, links externos, coleta de dados, chat, ou qualquer requisição de rede em runtime.
-- Nome do jogador vem de `PLAYER_NAME` em `src/config.ts`.
+- Vários jogadores por aparelho (`src/game/players.ts`), cada um com seu progresso (`progress:<id>`).
+  Nas falas, use o nome do jogador atual (`usePlayerName()`) e `g(player, 'o', 'a')` para concordância.
+- Inglês é sempre **falado e escrito**: `text` traz a frase completa, opções têm `word`, e há `translation`.
+- A voz é a do aparelho (Web Speech API); `voiceScore` escolhe a mais natural e os pais podem trocar.
 
 ## Dados primeiro
 - `src/data/countries.ts` é a fonte única de verdade. Desafios são **gerados** a partir dos dados.

@@ -62,7 +62,8 @@ export function numberOptions(
 ): Option[] {
   const min = opts.min ?? 0
   const values = new Set<number>([answer])
-  const deltas = rng.shuffle([-2, -1, 1, 2, 3, -3])
+  // Para números maiores, inclui erros comuns de dezena (±10).
+  const deltas = answer >= 15 ? [...rng.shuffle([-10, 10]).slice(0, 1), ...rng.shuffle([-2, -1, 1, 2, 3, -3])] : rng.shuffle([-2, -1, 1, 2, 3, -3])
   for (const d of deltas) {
     if (values.size >= count) break
     const v = answer + d
@@ -108,6 +109,7 @@ export function sameSet<T>(a: T[], b: T[]): boolean {
   return a.length === b.length && a.every((x) => b.includes(x))
 }
 
-export function optionCount(level: number): number {
-  return level === 1 ? 3 : 4
+/** Sempre 4 opções: com 3, chutar acerta demais. */
+export function optionCount(_level?: number): number {
+  return 4
 }

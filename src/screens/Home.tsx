@@ -1,18 +1,18 @@
-import { GAME_TITLE, PLAYER_NAME } from '../config'
 import { Plane } from '../components/Plane'
 import { SpeakButton } from '../components/SpeakButton'
-import { useGame } from '../game/GameContext'
-import { pt, speak } from '../lib/speech'
 import { COUNTRIES } from '../data/countries'
+import { useGame } from '../game/GameContext'
+import { g, passportTitle } from '../game/players'
+import { pt, speak } from '../lib/speech'
 
 export function Home() {
-  const { go, progress } = useGame()
+  const { go, progress, player } = useGame()
+  if (!player) return null
+  const n = progress.completed.length
   const greeting = pt(
-    progress.completed.length
-      ? `Olá, ${PLAYER_NAME}! Você já tem ${progress.completed.length} ${
-          progress.completed.length === 1 ? 'carimbo' : 'carimbos'
-        } no passaporte. Pronto para a próxima viagem?`
-      : `Olá, ${PLAYER_NAME}! Pronto para viajar pelo mundo e colecionar bandeiras?`,
+    n
+      ? `Oi, ${player.name}! Você já tem ${n} ${n === 1 ? 'carimbo' : 'carimbos'} no passaporte. ${g(player, 'Pronto', 'Pronta')} para a próxima viagem?`
+      : `Oi, ${player.name}! ${g(player, 'Pronto', 'Pronta')} para viajar pelo mundo e colecionar bandeiras?`,
   )
 
   return (
@@ -22,13 +22,22 @@ export function Home() {
         <span>☁️</span>
         <span>☁️</span>
       </div>
-      <div className="home-plane">
-        <Plane size={140} angle={-12} />
+      <div className="players-top">
+        <button type="button" className="parents-link" onClick={() => go({ name: 'players' })}>
+          🔄 Trocar jogador
+        </button>
       </div>
-      <h1 className="home-title">{GAME_TITLE}</h1>
+      <div className="home-plane">
+        <Plane size={130} angle={-12} />
+      </div>
+      <h1 className="home-title">
+        <span className="home-avatar">{player.avatar}</span> {passportTitle(player)}
+      </h1>
       <div className="home-greeting">
         <SpeakButton say={greeting} />
-        <p>Olá, {PLAYER_NAME}! Pronto para viajar?</p>
+        <p>
+          Oi, {player.name}! {g(player, 'Pronto', 'Pronta')} para viajar?
+        </p>
       </div>
 
       <button
@@ -43,7 +52,7 @@ export function Home() {
       </button>
 
       <p className="home-count">
-        🛂 {progress.completed.length} de {COUNTRIES.length} carimbos
+        🛂 {n} de {COUNTRIES.length} carimbos
       </p>
     </main>
   )

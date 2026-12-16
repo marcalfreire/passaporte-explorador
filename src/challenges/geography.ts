@@ -11,10 +11,11 @@ function base(ctx: GenContext, id: string): Pick<ChoiceChallenge, 'kind' | 'id' 
 
 const whichFlag: Generator = (ctx) => {
   const { country: c, rng, all, level } = ctx
-  // No nível 2+, os distratores são do mesmo continente (mais difícil).
-  const same = level >= 2
-  let others = otherCountries(all, c, optionCount(level) - 1, rng, (o) => !same || o.continent === c.continent)
-  if (others.length < optionCount(level) - 1) others = otherCountries(all, c, optionCount(level) - 1, rng)
+  // Distratores do mesmo continente quando possível (mais difícil); completa com outros.
+  const need = optionCount(level) - 1
+  let others = otherCountries(all, c, need, rng, (o) => o.continent === c.continent)
+  if (others.length < need)
+    others = [...others, ...otherCountries(all, c, need - others.length, rng, (o) => o.continent !== c.continent)]
   return {
     ...base(ctx, 'which-flag'),
     text: `Qual é a bandeira ${c.of}?`,
@@ -129,8 +130,43 @@ const capitalOf: Generator = (ctx) => {
   }
 }
 
+/** Mostra a bandeira e pergunta o nome do país (nomes escritos e narrados). */
+const whichCountry: Generator = (ctx) => {
+  const { country: c, rng, all } = ctx
+  let others = otherCountries(all, c, 3, rng, (o) => o.continent === c.continent)
+  if (others.length < 3) others = [...others, ...otherCountries(all, c, 3 - others.length, rng, (o) => o.continent !== c.continent)]
+  return {
+    ...base(ctx, 'which-country'),
+    text: 'De qual país é esta bandeira?',
+    prompt: [pt('De qual país é esta bandeira?')],
+    visual: { flags: [c.code] },
+    options: rng.shuffle([c, ...others]).map((o) => ({ id: o.code, text: o.name.pt, say: pt(o.name.pt) })),
+    answer: c.code,
+    hint: [pt('Toque no alto-falante de cada resposta para ouvir o nome do país.')],
+    explain: [pt(`Isso! É a bandeira ${c.of}.`)],
+  }
+}
+
+/** "Qual destes países NÃO fica na Europa?" */
+const notInContinent: Generator = (ctx) => {
+  const { country: c, rng, all } = ctx
+  const same = otherCountries(all, c, 2, rng, (o) => o.continent === c.continent)
+  if (same.length < 2) return null
+  const [odd] = otherCountries(all, c, 1, rng, (o) => o.continent !== c.continent)
+  const cont = CONTINENT_BY_ID[c.continent].name.pt
+  return {
+    ...base(ctx, 'not-in-continent'),
+    text: `Qual NÃO fica na ${cont}?`,
+    prompt: [pt(`Três destes países ficam na ${cont}. Qual deles NÃO fica na ${cont}?`)],
+    options: rng.shuffle([c, ...same, odd]).map((o) => flagOption(o, true)),
+    answer: odd.code,
+    hint: [pt(`Pense em onde fica cada país no mapa. Um deles está em outro continente.`)],
+    explain: [pt(`Isso! ${odd.name.pt} fica na ${CONTINENT_BY_ID[odd.continent].name.pt}.`)],
+  }
+}
+
 export const GEOGRAPHY: GeneratorTable = {
-  1: [whichFlag, whichContinent],
-  2: [neighbor, sameContinent, whichFlag, whichContinent],
-  3: [capital, capitalOf, neighbor],
+  1: [whichFlag, whichContinent, whichCountry],
+  2: [neighbor, sameContinent, notInContinent, whichCountry],
+  3: [capital, capitalOf, neighbor, notInContinent],
 }

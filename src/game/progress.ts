@@ -1,5 +1,5 @@
 import { storage, type KeyValueStore } from '../lib/storage'
-import { INITIAL_LEVEL, SUBJECTS, type LevelState, type Subject } from './levels'
+import { SUBJECTS, type Level, type LevelState, type Subject } from './levels'
 
 export interface Progress {
   version: 1
@@ -14,16 +14,16 @@ export interface Progress {
   lastCountry: string | null
 }
 
-const KEY = 'progress'
+const keyOf = (playerId: string) => `progress:${playerId}`
 
 function bySubject<T>(make: () => T): Record<Subject, T> {
   return Object.fromEntries(SUBJECTS.map((s) => [s, make()])) as Record<Subject, T>
 }
 
-export function emptyProgress(): Progress {
+export function emptyProgress(startLevel: Level = 1): Progress {
   return {
     version: 1,
-    levels: bySubject(() => ({ ...INITIAL_LEVEL })),
+    levels: bySubject(() => ({ level: startLevel, streak: 0, misses: 0 })),
     stats: bySubject(() => ({ correct: 0, wrong: 0 })),
     completed: [],
     stampDates: {},
@@ -32,10 +32,10 @@ export function emptyProgress(): Progress {
   }
 }
 
-/** Lê o progresso salvo, completando campos que faltem (dados antigos ou corrompidos). */
-export function loadProgress(store: KeyValueStore = storage): Progress {
-  const empty = emptyProgress()
-  const saved = store.get<Partial<Progress> | null>(KEY, null)
+/** Lê o progresso salvo do jogador, completando campos que faltem (dados antigos ou corrompidos). */
+export function loadProgress(playerId: string, startLevel: Level = 1, store: KeyValueStore = storage): Progress {
+  const empty = emptyProgress(startLevel)
+  const saved = store.get<Partial<Progress> | null>(keyOf(playerId), null)
   if (!saved || typeof saved !== 'object') return empty
   return {
     ...empty,
@@ -48,10 +48,10 @@ export function loadProgress(store: KeyValueStore = storage): Progress {
   }
 }
 
-export function saveProgress(p: Progress, store: KeyValueStore = storage) {
-  store.set(KEY, p)
+export function saveProgress(playerId: string, p: Progress, store: KeyValueStore = storage) {
+  store.set(keyOf(playerId), p)
 }
 
-export function clearProgress(store: KeyValueStore = storage) {
-  store.remove(KEY)
+export function clearProgress(playerId: string, store: KeyValueStore = storage) {
+  store.remove(keyOf(playerId))
 }

@@ -12,6 +12,8 @@ export interface Option {
   text?: string
   /** Texto pequeno embaixo (nome). */
   caption?: string
+  /** Palavra escrita em inglês embaixo da opção (inglês falado E escrito). */
+  word?: string
   color?: FlagColor
   shape?: FlagShape
   continent?: Continent
@@ -28,7 +30,11 @@ export interface Visual {
   op?: string
   /** Sequência lógica: bandeiras e um "?" no final. */
   sequence?: string[]
+  /** Mostra a fila de bandeiras sem o "?" no final. */
+  hideMissing?: boolean
   emoji?: string
+  /** Palavra ou frase grande para ler (desafios de leitura em inglês). */
+  read?: string
   /** Conta escrita, ex.: "3 + 4 = ?" */
   equation?: string
 }
@@ -40,8 +46,10 @@ interface ChallengeBase {
   level: Level
   /** Narrado ao abrir e no botão 🔊. */
   prompt: Utterance[]
-  /** Texto curto exibido (a narração é o principal). */
+  /** Texto exibido. Nos desafios de inglês é a frase completa, igual à falada. */
   text: string
+  /** Tradução em português, mostrada no botão "Em português". */
+  translation?: string
   hint: Utterance[]
   /** Narrado depois do acerto. */
   explain?: Utterance[]

@@ -74,7 +74,7 @@ function whereIs(topic: Topic): Generator {
 
 
 export const SCIENCE: GeneratorTable = {
-  1: [whichThing('animal'), whichThing('food')],
-  2: [whichThing('animal'), whichThing('food'), whichThing('place')],
-  3: [whichThing('place'), whereIs('animal'), whereIs('food'), whereIs('place')],
+  1: [whichThing('animal'), whichThing('food'), whichThing('place')],
+  2: [whichThing('place'), whereIs('animal'), whichThing('food')],
+  3: [whereIs('place'), whereIs('food'), whereIs('animal')],
 }

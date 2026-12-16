@@ -31,7 +31,7 @@ export const NUMBERS_EN = [
 export const PRAISE = [
   'Muito bem, {nome}!',
   'Isso aí, {nome}!',
-  'Acertou! Que explorador!',
+  'Acertou! Que viagem incrível!',
   'Uhuu! Você é demais!',
   'Perfeito, {nome}!',
   'Mandou bem!',
@@ -40,7 +40,7 @@ export const PRAISE = [
 export const ENCOURAGE = [
   'Quase! Vamos tentar de novo.',
   'Boa tentativa! Olha a dica.',
-  'Tudo bem errar, explorador. Tenta outra vez!',
+  'Tudo bem errar. Tenta outra vez!',
   'Hmm, não foi essa. Você consegue!',
 ]
 

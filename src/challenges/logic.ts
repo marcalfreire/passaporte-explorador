@@ -11,9 +11,10 @@ function base(ctx: GenContext, id: string): Pick<ChoiceChallenge, 'kind' | 'id' 
 
 /** Padrões por nível: letras viram bandeiras. */
 const PATTERNS: Record<1 | 2 | 3, string[]> = {
-  1: ['ABABAB', 'AABBAA'],
-  2: ['ABCABC', 'AABAAB', 'ABBABB'],
-  3: ['ABCCABCC', 'AABCAABC', 'ABCBABCB'],
+  1: ['ABCABC', 'AABAAB', 'ABBABB'],
+  2: ['ABCCABCC', 'AABCAABC', 'ABCBABCB', 'ABCDABCD'],
+  // Padrões que crescem ou espelham: exigem perceber a regra, não só a repetição.
+  3: ['ABAABAAAB', 'ABCDDCBA', 'ABBCCCABBCCC'],
 }
 
 const sequence: Generator = (ctx) => {
@@ -84,23 +85,7 @@ const oneWithProperty: Generator = (ctx) => {
   return null
 }
 
-/** Nível 1: três iguais e uma diferente. */
-const oddOne: Generator = (ctx) => {
-  const { country: c, rng, all } = ctx
-  const [other] = otherCountries(all, c, 1, rng)
-  const flags = rng.shuffle([c.code, c.code, c.code, other.code])
-  return {
-    ...base(ctx, 'odd-one'),
-    text: 'Qual é diferente?',
-    prompt: [pt('Três bandeiras são iguais e uma é diferente. Qual é a diferente?')],
-    options: flags.map((code, i) => ({ id: `${code}-${i}`, flag: code })),
-    answer: `${other.code}-${flags.indexOf(other.code)}`,
-    hint: [pt(`Três são a bandeira ${c.of}. Procure a que não é.`)],
-    explain: [pt(`Isso! Aquela é a bandeira ${other.of}.`)],
-  }
-}
-
-/** Nível 3: duas condições ao mesmo tempo. */
+/** Duas condições ao mesmo tempo. */
 const twoProperties: Generator = (ctx) => {
   const { country: c, rng, all } = ctx
   const props = PROPERTIES.filter((p) => p.test(c))
@@ -113,7 +98,7 @@ const twoProperties: Generator = (ctx) => {
     if (others.length < 3) continue
     return {
       ...base(ctx, `two-props-${p1.id}-${p2.id}`),
-      text: `${p1.label} e ${p2.label}`,
+      text: `Qual ${p1.label} e ${p2.label}?`,
       prompt: [pt(`Qual bandeira ${p1.label} e também ${p2.label}?`)],
       options: rng.shuffle([c, ...others]).map((o) => flagOption(o)),
       answer: c.code,
@@ -124,8 +109,48 @@ const twoProperties: Generator = (ctx) => {
   return null
 }
 
+/** "Qual destas bandeiras NÃO tem vermelho?" */
+const notProperty: Generator = (ctx) => {
+  const { country: c, rng, all } = ctx
+  const props = rng.shuffle(PROPERTIES.filter((p) => !p.test(c) && !p.id.startsWith('no-')))
+  for (const p of props) {
+    const others = otherCountries(all, c, 3, rng, (o) => p.test(o))
+    if (others.length < 3) continue
+    return {
+      ...base(ctx, `not-${p.id}`),
+      text: `Qual NÃO ${p.label}?`,
+      prompt: [pt(`Três destas bandeiras ${p.label.replace(/^tem/, 'têm')}. Qual delas NÃO ${p.label}?`)],
+      options: rng.shuffle([c, ...others]).map((o) => flagOption(o)),
+      answer: c.code,
+      hint: [pt(`Olhe cada bandeira e pergunte: ela ${p.label}? Procure a que não tem.`)],
+      explain: [pt(`Isso! A bandeira ${c.of} não ${p.label}.`)],
+    }
+  }
+  return null
+}
+
+/** "Quantas destas bandeiras têm estrelas?" — classificar e contar. */
+const countWithProperty: Generator = (ctx) => {
+  const { country: c, rng, all } = ctx
+  const p = rng.pick(PROPERTIES.filter((x) => !x.id.startsWith('no-')))
+  const flags = [c, ...otherCountries(all, c, 5, rng)]
+  const n = flags.filter(p.test).length
+  const opts = new Set([n])
+  for (const d of rng.shuffle([1, -1, 2, -2, 3])) if (opts.size < 4 && n + d >= 0 && n + d <= 6) opts.add(n + d)
+  return {
+    ...base(ctx, `count-${p.id}`),
+    text: `Quantas ${p.label.replace(/^tem/, 'têm')}?`,
+    prompt: [pt(`Quantas destas bandeiras ${p.label.replace(/^tem/, 'têm')}?`)],
+    visual: { sequence: rng.shuffle(flags).map((f) => f.code), hideMissing: true },
+    options: rng.shuffle([...opts]).map((v) => ({ id: `n${v}`, text: String(v), say: pt(String(v)) })),
+    answer: `n${n}`,
+    hint: [pt(`Olhe uma por uma. Se ela ${p.label}, levante um dedinho.`)],
+    explain: [pt(`Isso! São ${n}.`)],
+  }
+}
+
 export const LOGIC: GeneratorTable = {
-  1: [sequence, oddOne],
-  2: [sequence, oneWithProperty],
-  3: [sequence, twoProperties, oneWithProperty],
+  1: [sequence, oneWithProperty],
+  2: [sequence, twoProperties, notProperty, countWithProperty],
+  3: [sequence, twoProperties, countWithProperty, notProperty],
 }

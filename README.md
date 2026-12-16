@@ -7,6 +7,14 @@ no passaporte e a bandeira na coleção.
 Funciona no navegador, sem servidor, sem anúncios e sem coletar dados. O progresso fica salvo
 no próprio aparelho.
 
+## Jogadores e voz
+
+- Ao abrir, o jogo pergunta **quem vai jogar**. Cada jogador tem nome, bichinho, nível inicial
+  e o próprio progresso.
+- A **Área dos Pais** (⚙️, protegida por uma conta de multiplicação) tem o seletor de voz com
+  botão de teste, velocidade e jeito de falar, além de um passo a passo para instalar vozes
+  mais naturais no Android.
+
 ## Rodar
 
 Precisa do Node.js 20 ou mais novo.

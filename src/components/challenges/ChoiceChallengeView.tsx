@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import type { ChoiceChallenge, Option, Visual } from '../../challenges/types'
-import { PLAYER_NAME } from '../../config'
+import { usePlayerName } from '../../game/GameContext'
 import { COLORS, ENCOURAGE, PRAISE, PRAISE_EN } from '../../data/vocab'
 import { celebrate } from '../../lib/confetti'
 import { en, pt, speak } from '../../lib/speech'
@@ -24,6 +24,8 @@ export function ChoiceChallengeView({ challenge, onAttempt, onNext, isLast }: Pr
   const [wrong, setWrong] = useState<Set<string>>(new Set())
   const [solved, setSolved] = useState(false)
   const [shake, setShake] = useState<string | null>(null)
+  const [showPt, setShowPt] = useState(false)
+  const name = usePlayerName()
   const nextRef = useRef<HTMLButtonElement>(null)
 
   useEffect(() => {
@@ -42,7 +44,7 @@ export function ChoiceChallengeView({ challenge, onAttempt, onNext, isLast }: Pr
       const praise =
         challenge.subject === 'english'
           ? en(randomOf(PRAISE_EN))
-          : pt(randomOf(PRAISE).replace('{nome}', PLAYER_NAME))
+          : pt(randomOf(PRAISE).replace('{nome}', name))
       speak([praise, ...(challenge.explain ?? [])])
       onAttempt(true, wrong.size === 0)
     } else {
@@ -60,10 +62,32 @@ export function ChoiceChallengeView({ challenge, onAttempt, onNext, isLast }: Pr
     <div className="challenge">
       <div className="prompt-row">
         <SpeakButton say={challenge.prompt} />
-        <p className="prompt-text" lang={challenge.prompt[0]?.lang}>
+        <p
+          className={`prompt-text ${challenge.subject === 'english' ? 'prompt-english' : ''}`}
+          lang={challenge.prompt[0]?.lang}
+        >
           {challenge.text}
         </p>
       </div>
+
+      {challenge.translation && (
+        <div className="translation-row">
+          {showPt ? (
+            <p className="translation">Em português: {challenge.translation}</p>
+          ) : (
+            <button
+              type="button"
+              className="translate-btn"
+              onClick={() => {
+                setShowPt(true)
+                speak(pt(challenge.translation!))
+              }}
+            >
+              Em português?
+            </button>
+          )}
+        </div>
+      )}
 
       {challenge.visual && <VisualView visual={challenge.visual} />}
 
@@ -84,7 +108,7 @@ export function ChoiceChallengeView({ challenge, onAttempt, onNext, isLast }: Pr
               >
                 <OptionContent opt={opt} />
               </button>
-              {opt.say && (opt.caption || (opt.text && opt.text.length > 2) || opt.color || opt.shape || opt.emoji) && (
+              {opt.say && (opt.caption || opt.word || (opt.text && opt.text.length > 2) || opt.color || opt.shape || opt.emoji) && (
                 <div className="option-speak">
                   <SpeakButton say={opt.say} size="small" label={`Ouvir: ${opt.say.text}`} />
                 </div>
@@ -119,6 +143,11 @@ function OptionContent({ opt }: { opt: Option }) {
       {opt.emoji && <span className="option-emoji">{opt.emoji}</span>}
       {opt.text && <span className="option-text">{opt.text}</span>}
       {opt.caption && <span className="option-caption">{opt.caption}</span>}
+      {opt.word && (
+        <span className="option-word" lang="en">
+          {opt.word}
+        </span>
+      )}
     </>
   )
 }
@@ -152,7 +181,15 @@ function VisualView({ visual }: { visual: Visual }) {
           {visual.sequence.map((f, i) => (
             <Flag key={i} code={f} className="seq-flag" />
           ))}
-          <span className="seq-missing">?</span>
+          {!visual.hideMissing && <span className="seq-missing">?</span>}
+        </div>
+      )}
+      {visual.read && (
+        <div className="read-row">
+          <p className={`read-text ${visual.read.length > 20 ? 'read-long' : ''}`} lang="en">
+            {visual.read}
+          </p>
+          <SpeakButton say={en(visual.read.toLowerCase())} size="small" label="Ouvir em inglês" />
         </div>
       )}
       {visual.emoji && <div className="visual-emoji">{visual.emoji}</div>}

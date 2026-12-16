@@ -7,10 +7,10 @@ import { ChoiceChallengeView } from '../components/challenges/ChoiceChallengeVie
 import { Flag } from '../components/Flag'
 import { SpeakButton } from '../components/SpeakButton'
 import { TopBar } from '../components/TopBar'
-import { PLAYER_NAME } from '../config'
 import { getCountry } from '../data/countries'
 import { CONTINENT_BY_ID } from '../data/continents'
 import { useGame } from '../game/GameContext'
+import { g } from '../game/players'
 import { SUBJECT_ICONS, SUBJECT_NAMES } from '../game/levels'
 import { celebrate } from '../lib/confetti'
 import { pt, speak, stop } from '../lib/speech'
@@ -19,7 +19,8 @@ type Phase = 'intro' | 'play' | 'stamp'
 
 export function CountryStage({ code }: { code: string }) {
   const country = getCountry(code)
-  const { go, progress, recordAttempt, completeCountry } = useGame()
+  const { go, progress, recordAttempt, completeCountry, player } = useGame()
+  const name = player?.name ?? 'explorador'
   const rng = useMemo(() => createRng(), [])
   const subjects = useMemo(() => planStage(rng), [rng])
   const used = useRef(new Set<string>())
@@ -41,7 +42,7 @@ export function CountryStage({ code }: { code: string }) {
   }
 
   const welcome = [
-    pt(`Bem-vindo ${toCountry(country)}, ${PLAYER_NAME}!`),
+    pt(`${g(player, 'Bem-vindo', 'Bem-vinda')} ${toCountry(country)}, ${name}!`),
     pt(`Para ganhar o carimbo, você vai fazer ${subjects.length} desafios.`),
   ]
 
@@ -65,7 +66,7 @@ export function CountryStage({ code }: { code: string }) {
       setPhase('stamp')
       celebrate(true)
       speak([
-        pt(`Parabéns, ${PLAYER_NAME}! Você ganhou o carimbo ${country.of}!`),
+        pt(`Parabéns, ${name}! Você ganhou o carimbo ${country.of}!`),
         pt('E a bandeira entrou na sua coleção.'),
         pt(`Sabia que... ${country.flag.fact}`),
       ])
@@ -100,7 +101,7 @@ export function CountryStage({ code }: { code: string }) {
           <Flag code={code} className="intro-flag" />
           <div className="prompt-row">
             <SpeakButton say={welcome} />
-            <p className="prompt-text">Bem-vindo! 👋</p>
+            <p className="prompt-text">{g(player, 'Bem-vindo', 'Bem-vinda')}! 👋</p>
           </div>
           <p className="intro-sub">
             {capitalize(named(country))} fica na {CONTINENT_BY_ID[country.continent].name.pt}.
