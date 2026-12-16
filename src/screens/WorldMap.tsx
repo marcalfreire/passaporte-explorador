@@ -21,6 +21,25 @@ import { pt, speak } from '../lib/speech'
 
 const FLY_MS = 1400
 
+/**
+ * Onde a bandeira fica no mapa. Na Europa os países são pequenos e as bandeiras se
+ * encostam, então algumas saem um pouco do lugar exato (só no desenho).
+ */
+const PIN_NUDGE: Record<string, [number, number]> = {
+  pt: [-2, -1.8],
+  es: [2, 0.3],
+  de: [0, 2.2],
+  ch: [-0.8, -0.6],
+  fr: [-1.5, 0],
+  it: [1.5, -1.5],
+  gb: [-1, 0.5],
+}
+
+function pinPos(c: Country) {
+  const [dLon, dLat] = PIN_NUDGE[c.code] ?? [0, 0]
+  return project(c.geo.lon + dLon, c.geo.lat + dLat)
+}
+
 export function WorldMap({ continent }: { continent?: Continent }) {
   const { go, progress, setLastCountry } = useGame()
   const [flyingTo, setFlyingTo] = useState<Country | null>(null)
@@ -28,14 +47,14 @@ export function WorldMap({ continent }: { continent?: Continent }) {
   const info = continent ? CONTINENT_BY_ID[continent] : null
   const viewBox = info ? viewBoxOf(info.view) : `0 0 ${MAP_WIDTH} ${MAP_HEIGHT}`
   const [, , vbWidth, vbHeight] = viewBox.split(' ').map(Number)
-  const pinR = Math.max(vbWidth, vbHeight) * 0.045
+  const pinR = Math.max(vbWidth, vbHeight) * (continent === 'europa' ? 0.04 : 0.045)
   const planeSize = info ? pinR * 2.6 : vbWidth * 0.05
   // Parado, o avião fica um pouco acima do alfinete para não cobrir a bandeira.
   const lift = info && !flyingTo ? pinR * 1.9 : 0
 
   const home = COUNTRY_BY_CODE[progress.lastCountry ?? 'br']
-  const from = project(home.geo.lon, home.geo.lat)
-  const target = flyingTo ? project(flyingTo.geo.lon, flyingTo.geo.lat) : from
+  const from = pinPos(home)
+  const target = flyingTo ? pinPos(flyingTo) : from
   const angle = flyingTo ? (Math.atan2(target.y - from.y, target.x - from.x) * 180) / Math.PI : -15
 
   const countries = continent ? COUNTRIES.filter((c) => c.continent === continent) : []
@@ -110,7 +129,7 @@ export function WorldMap({ continent }: { continent?: Continent }) {
             })}
 
           {countries.map((c) => {
-            const p = project(c.geo.lon, c.geo.lat)
+            const p = pinPos(c)
             const done = progress.completed.includes(c.code)
             const open = isAvailable(c.code)
             const clipId = `clip-${c.code}`

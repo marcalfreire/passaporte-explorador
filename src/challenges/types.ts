@@ -19,7 +19,12 @@ export interface Option {
   continent?: Continent
   /** Narração da opção (botão 🔊 da opção e ao tocar). */
   say?: Utterance
+  /** Bandeira com "erro" de propósito (desafio "ache o erro"). */
+  variant?: FlagVariant
 }
+
+/** Erros que dá para mostrar numa bandeira só com CSS. */
+export type FlagVariant = 'hue' | 'hue2' | 'mirror' | 'flip' | 'gray'
 
 export interface Visual {
   /** Bandeiras grandes mostradas no enunciado. */
@@ -62,7 +67,38 @@ export interface ChoiceChallenge extends ChallengeBase {
   answer: string
 }
 
-export type Challenge = ChoiceChallenge
+/** Pintar a bandeira: toca numa cor e depois na parte da bandeira. */
+export interface PaintChallenge extends ChallengeBase {
+  kind: 'paint'
+  flag: string
+  /** copy: modelo sempre à vista; memory: some depois de olhar, dá para espiar; hard: sem espiar. */
+  mode: 'copy' | 'memory' | 'hard'
+  palette: FlagColor[]
+}
+
+/** Quebra-cabeça: troca as peças de lugar até a bandeira ficar certa. */
+export interface PuzzleChallenge extends ChallengeBase {
+  kind: 'puzzle'
+  flag: string
+  rows: number
+  cols: number
+  /** Ordem inicial das peças (índice da peça em cada posição). */
+  start: number[]
+  /** Mostra a bandeira pronta ao lado. */
+  reference: boolean
+}
+
+/** Tocar no mapa: o continente (mode continent) ou o ponto certo entre vários (mode point). */
+export interface MapChallenge extends ChallengeBase {
+  kind: 'map'
+  mode: 'continent' | 'point'
+  /** Resposta: id do continente ou código do país. */
+  answer: string
+  /** Países que aparecem como pontos (mode point). */
+  points?: string[]
+}
+
+export type Challenge = ChoiceChallenge | PaintChallenge | PuzzleChallenge | MapChallenge
 
 export interface GenContext {
   country: Country

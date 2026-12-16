@@ -7,13 +7,16 @@ import { Home } from './screens/Home'
 import { NewPlayer } from './screens/NewPlayer'
 import { ParentsArea } from './screens/ParentsArea'
 import { PlayerSelect } from './screens/PlayerSelect'
+import { DevChallenge } from './screens/DevChallenge'
 import { Start } from './screens/Start'
 import { WorldMap } from './screens/WorldMap'
 
 function Router() {
   const { screen, player } = useGame()
+  const dev = import.meta.env.DEV && location.hash.startsWith('#desafio=') ? location.hash.slice(9) : null
   // O nome do jogador é separado do resto da frase na narração gravada.
   useEffect(() => setSpeechNames(player ? [player.name] : []), [player])
+  if (dev) return <DevChallenge spec={dev} />
   if (screen.name === 'players') return <PlayerSelect />
   if (screen.name === 'new-player') return <NewPlayer />
   if (screen.name === 'parents') return <ParentsArea back={screen.back} />

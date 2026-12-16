@@ -1,3 +1,4 @@
+import { findError, paint, puzzle } from './interactive'
 import type { Country } from '../data/types'
 import { pt } from '../lib/speech'
 import type { ChoiceChallenge, GenContext, Generator, GeneratorTable } from './types'
@@ -150,7 +151,7 @@ const countWithProperty: Generator = (ctx) => {
 }
 
 export const LOGIC: GeneratorTable = {
-  1: [sequence, oneWithProperty],
-  2: [sequence, twoProperties, notProperty, countWithProperty],
-  3: [sequence, twoProperties, countWithProperty, notProperty],
+  1: [sequence, oneWithProperty, findError, puzzle, paint],
+  2: [sequence, twoProperties, notProperty, countWithProperty, findError, puzzle, paint],
+  3: [sequence, twoProperties, countWithProperty, findError, puzzle, paint],
 }

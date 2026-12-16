@@ -8,6 +8,7 @@ import { LOGIC } from './logic'
 import { MATH } from './math'
 import type { Rng } from './random'
 import { SCIENCE } from './science'
+import type { Utterance } from '../lib/speech'
 import type { Challenge, GeneratorTable } from './types'
 
 export const GENERATORS: Record<Subject, GeneratorTable> = {
@@ -54,4 +55,11 @@ export function generateChallenge(
   }
   // Nunca deveria chegar aqui: "qual é a bandeira" serve para qualquer país.
   return GEOGRAPHY[1][0]({ country, level: 1, rng, all })!
+}
+
+/** Todas as falas que um desafio pode narrar (usado pelo extrator de áudios e pelos testes). */
+export function challengeUtterances(ch: Challenge): Utterance[] {
+  const out: Utterance[] = [...ch.prompt, ...ch.hint, ...(ch.explain ?? [])]
+  if (ch.kind === 'choice') for (const o of ch.options) if (o.say) out.push(o.say)
+  return out
 }

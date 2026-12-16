@@ -4,7 +4,7 @@ import { generateChallenge, planStage } from '../challenges'
 import { createRng } from '../challenges/random'
 import type { Challenge } from '../challenges/types'
 import { capitalize, named } from '../challenges/util'
-import { ChoiceChallengeView } from '../components/challenges/ChoiceChallengeView'
+import { ChallengeView } from '../components/challenges/ChallengeView'
 import { Flag } from '../components/Flag'
 import { SpeakButton } from '../components/SpeakButton'
 import { TopBar } from '../components/TopBar'
@@ -122,7 +122,7 @@ export function CountryStage({ code }: { code: string }) {
       )}
 
       {phase === 'play' && challenge && (
-        <ChoiceChallengeView
+        <ChallengeView
           key={`${index}-${challenge.id}`}
           challenge={challenge}
           isLast={index === subjects.length - 1}

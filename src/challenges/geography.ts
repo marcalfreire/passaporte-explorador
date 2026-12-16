@@ -1,3 +1,4 @@
+import { mapContinent, mapPoint } from './interactive'
 import { CONTINENTS, CONTINENT_BY_ID } from '../data/continents'
 import { pt } from '../lib/speech'
 import type { ChoiceChallenge, GenContext, Generator, GeneratorTable } from './types'
@@ -166,7 +167,7 @@ const notInContinent: Generator = (ctx) => {
 }
 
 export const GEOGRAPHY: GeneratorTable = {
-  1: [whichFlag, whichContinent, whichCountry],
-  2: [neighbor, sameContinent, notInContinent, whichCountry],
-  3: [capital, capitalOf, neighbor, notInContinent],
+  1: [whichFlag, whichContinent, whichCountry, mapContinent],
+  2: [neighbor, sameContinent, notInContinent, whichCountry, mapPoint],
+  3: [capital, capitalOf, neighbor, notInContinent, mapPoint],
 }

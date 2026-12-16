@@ -15,6 +15,7 @@ export const FRASES = {
   escolhaContinente: 'Escolha um continente no mapa!',
   toqueContinente: 'Toque num continente para ver os países!',
   toqueBandeira: 'Toque numa bandeira para voar até lá!',
+  escolhaCor: 'Escolha uma cor primeiro.',
   bandeiraColecao: 'E a bandeira entrou na sua coleção.',
   testeVelocidade: 'Assim está bom?',
   testeAnimacao: 'Uhuu! Muito bem!',

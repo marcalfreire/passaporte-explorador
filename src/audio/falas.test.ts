@@ -1,11 +1,11 @@
 import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { GENERATORS } from '../challenges'
+import { challengeUtterances, GENERATORS } from '../challenges'
 import { createRng } from '../challenges/random'
 import { COUNTRIES } from '../data/countries'
 import { SUBJECTS, type Level } from '../game/levels'
 import { setFalas, type Fala } from '../lib/falas'
-import { clipsFor, en, pt, setSpeechNames, type Utterance } from '../lib/speech'
+import { clipsFor, en, pt, setSpeechNames } from '../lib/speech'
 import { boasVindas, FRASES, parabens, saudacao } from './frases'
 
 const falas: Fala[] = JSON.parse(readFileSync(new URL('../../public/audio/falas.json', import.meta.url), 'utf8'))
@@ -40,9 +40,7 @@ describe('falas.json (rode `npm run falas` se falhar)', () => {
             for (let seed = 90001; seed <= 90010; seed++) {
               const ch = gen({ country, level: lv, rng: createRng(seed), all: COUNTRIES })
               if (!ch) continue
-              const us: Utterance[] = [...ch.prompt, ...ch.hint, ...(ch.explain ?? [])]
-              for (const o of ch.options) if (o.say) us.push(o.say)
-              for (const u of us) if (!clipsFor(u)) missing.push(u.text)
+              for (const u of challengeUtterances(ch)) if (!clipsFor(u)) missing.push(u.text)
             }
     expect(missing).toEqual([])
   })

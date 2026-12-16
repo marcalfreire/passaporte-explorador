@@ -470,6 +470,11 @@
   "idioma": "pt"
  },
  {
+  "id": "tela-escolhaCor",
+  "texto": "Escolha uma cor primeiro.",
+  "idioma": "pt"
+ },
+ {
   "id": "tela-bandeiraColecao",
   "texto": "E a bandeira entrou na sua coleção.",
   "idioma": "pt"
@@ -3345,6 +3350,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-jy2vlm",
+  "texto": "Toque no continente onde fica o Brasil.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1ycz8vz",
   "texto": "Qual destes países é vizinho do Brasil? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -3372,6 +3382,21 @@
  {
   "id": "pt-qubiv6",
   "texto": "Isso! Argentina também fica na América do Sul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1q3l5bj",
+  "texto": "Toque no ponto do mapa onde fica o Brasil.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-xcm20u",
+  "texto": "Lembre: Brasil fica na América do Sul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-45ofu3",
+  "texto": "Isso! Aí fica o Brasil.",
   "idioma": "pt"
  },
  {
@@ -4190,6 +4215,51 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-4oa50v",
+  "texto": "Uma destas bandeiras do Brasil está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-8y2y84",
+  "texto": "Olhe bem as cores de cada uma.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-cu0d84",
+  "texto": "Achou! Essa estava com as cores trocadas.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-121ftjj",
+  "texto": "Monte o quebra-cabeça da bandeira do Brasil! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1uqkxgz",
+  "texto": "Comece pelos cantos. Qual peça fica em cima, do lado esquerdo?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1qf6oz4",
+  "texto": "Montou! Essa é a bandeira do Brasil.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1swsdtd",
+  "texto": "Pinte a bandeira do Brasil! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-dzfi2d",
+  "texto": "As partes com estrelinha ainda estão com a cor errada. Olhe de novo e tente outra cor.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1x5jji9",
+  "texto": "Que obra de arte! A bandeira do Brasil ficou perfeita.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-11gnxqk",
   "texto": "Qual bandeira tem estrelas e também tem um círculo?",
   "idioma": "pt"
@@ -4667,6 +4737,41 @@
  {
   "id": "pt-bou3i1",
   "texto": "Olhe uma por uma. Se ela tem a cor vermelha, levante um dedinho.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-hiej00",
+  "texto": "As cores estão certas. Olhe a posição: alguma está virada?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ey1xk5",
+  "texto": "Achou! Essa estava de cabeça para baixo.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1641y5z",
+  "texto": "Achou! Essa estava espelhada, virada de lado.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1et4pa2",
+  "texto": "Olhe bem a bandeira do Brasil. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1qm4b41",
+  "texto": "Três bandeiras do Brasil estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-qw1tv5",
+  "texto": "Olhe as cores, e veja se alguma está de cabeça para baixo ou virada de lado.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1dhh1la",
+  "texto": "Isso! Essa é a bandeira do Brasil de verdade.",
   "idioma": "pt"
  },
  {
@@ -5230,6 +5335,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1tmpnay",
+  "texto": "Toque no continente onde fica a Argentina.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1r45o05",
   "texto": "Qual destes países é vizinho da Argentina? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -5247,6 +5357,21 @@
  {
   "id": "pt-167trkq",
   "texto": "Isso! Brasil também fica na América do Sul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1k0urr9",
+  "texto": "Toque no ponto do mapa onde fica a Argentina.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-hwiyqm",
+  "texto": "Lembre: Argentina fica na América do Sul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1ns43i9",
+  "texto": "Isso! Aí fica a Argentina.",
   "idioma": "pt"
  },
  {
@@ -5367,6 +5492,31 @@
  {
   "id": "pt-9ahdde",
   "texto": "Isso! A bandeira da Argentina tem faixas deitadas.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-nkgn0l",
+  "texto": "Uma destas bandeiras da Argentina está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1adswvj",
+  "texto": "Monte o quebra-cabeça da bandeira da Argentina! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1esrhh8",
+  "texto": "Montou! Essa é a bandeira da Argentina.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-oy2ydd",
+  "texto": "Pinte a bandeira da Argentina! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-rt3l1z",
+  "texto": "Que obra de arte! A bandeira da Argentina ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -5537,6 +5687,21 @@
  {
   "id": "pt-nlt5wm",
   "texto": "Isso! A bandeira da Argentina não tem um círculo.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-jrpvl2",
+  "texto": "Olhe bem a bandeira da Argentina. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-o3y3vv",
+  "texto": "Três bandeiras da Argentina estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-qyhzu2",
+  "texto": "Isso! Essa é a bandeira da Argentina de verdade.",
   "idioma": "pt"
  },
  {
@@ -6025,6 +6190,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1qya44x",
+  "texto": "Toque no continente onde fica os Estados Unidos.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1a5akia",
   "texto": "Qual destes países é vizinho dos Estados Unidos? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -6170,6 +6340,21 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-wt190a",
+  "texto": "Toque no ponto do mapa onde fica os Estados Unidos.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ivefvm",
+  "texto": "Lembre: Estados Unidos fica na América do Norte.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1pu7rpi",
+  "texto": "Isso! Aí fica os Estados Unidos.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1if88ik",
   "texto": "Qual é a capital dos Estados Unidos?",
   "idioma": "pt"
@@ -6282,6 +6467,31 @@
  {
   "id": "pt-1jj8cyx",
   "texto": "Isso! A bandeira dos Estados Unidos tem estrelas.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-844e9y",
+  "texto": "Uma destas bandeiras dos Estados Unidos está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-6y03pc",
+  "texto": "Monte o quebra-cabeça da bandeira dos Estados Unidos! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-wo0kob",
+  "texto": "Montou! Essa é a bandeira dos Estados Unidos.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-c5b2ze",
+  "texto": "Pinte a bandeira dos Estados Unidos! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-11vpa7u",
+  "texto": "Que obra de arte! A bandeira dos Estados Unidos ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -6482,6 +6692,21 @@
  {
   "id": "pt-1vmaunk",
   "texto": "Isso! A bandeira dos Estados Unidos não tem a cor amarela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-xwcxt5",
+  "texto": "Olhe bem a bandeira dos Estados Unidos. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-12qwego",
+  "texto": "Três bandeiras dos Estados Unidos estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1gl3txj",
+  "texto": "Isso! Essa é a bandeira dos Estados Unidos de verdade.",
   "idioma": "pt"
  },
  {
@@ -6825,6 +7050,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1edu9ov",
+  "texto": "Toque no continente onde fica o Canadá.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-uac5de",
   "texto": "Qual destes países é vizinho do Canadá? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -6842,6 +7072,21 @@
  {
   "id": "pt-iomye",
   "texto": "Isso! Estados Unidos também fica na América do Norte.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1gjafca",
+  "texto": "Toque no ponto do mapa onde fica o Canadá.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-9o6x1d",
+  "texto": "Lembre: Canadá fica na América do Norte.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-kv018e",
+  "texto": "Isso! Aí fica o Canadá.",
   "idioma": "pt"
  },
  {
@@ -6967,6 +7212,21 @@
  {
   "id": "pt-1l5utta",
   "texto": "Isso! A bandeira do Canadá não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-8iwoda",
+  "texto": "Uma destas bandeiras do Canadá está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-4lxkqa",
+  "texto": "Monte o quebra-cabeça da bandeira do Canadá! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-mukryp",
+  "texto": "Montou! Essa é a bandeira do Canadá.",
   "idioma": "pt"
  },
  {
@@ -7182,6 +7442,16 @@
  {
   "id": "pt-17e5pan",
   "texto": "Isso! A bandeira do Canadá não tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-oskn5k",
+  "texto": "Três bandeiras do Canadá estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-10aguu1",
+  "texto": "Isso! Essa é a bandeira do Canadá de verdade.",
   "idioma": "pt"
  },
  {
@@ -7515,6 +7785,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-45ou6k",
+  "texto": "Toque no continente onde fica o México.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-ys4wzd",
   "texto": "Qual destes países é vizinho do México? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -7527,6 +7802,21 @@
  {
   "id": "pt-1rof9yp",
   "texto": "México fica na América do Norte. Qual destes países também fica na América do Norte?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1ac6vhl",
+  "texto": "Toque no ponto do mapa onde fica o México.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-16qz9y8",
+  "texto": "Lembre: México fica na América do Norte.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-r5d7v1",
+  "texto": "Isso! Aí fica o México.",
   "idioma": "pt"
  },
  {
@@ -7632,6 +7922,31 @@
  {
   "id": "pt-11kkxq1",
   "texto": "Isso! A bandeira do México não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1gensqx",
+  "texto": "Uma destas bandeiras do México está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-iomskd",
+  "texto": "Monte o quebra-cabeça da bandeira do México! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-gn4e1a",
+  "texto": "Montou! Essa é a bandeira do México.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ovdjwz",
+  "texto": "Pinte a bandeira do México! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1xa3pyz",
+  "texto": "Que obra de arte! A bandeira do México ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -7787,6 +8102,21 @@
  {
   "id": "pt-524g1w",
   "texto": "Isso! A bandeira do México não tem a cor azul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-teig2k",
+  "texto": "Olhe bem a bandeira do México. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-zp4x3",
+  "texto": "Três bandeiras do México estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ivfe7s",
+  "texto": "Isso! Essa é a bandeira do México de verdade.",
   "idioma": "pt"
  },
  {
@@ -8145,8 +8475,28 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-3z9v73",
+  "texto": "Toque no continente onde fica a Jamaica.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1167aoy",
   "texto": "Jamaica fica na América do Norte. Qual destes países também fica na América do Norte?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-8psgus",
+  "texto": "Toque no ponto do mapa onde fica a Jamaica.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1dj02xd",
+  "texto": "Lembre: Jamaica fica na América do Norte.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-kv2sf4",
+  "texto": "Isso! Aí fica a Jamaica.",
   "idioma": "pt"
  },
  {
@@ -8250,6 +8600,31 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-bh4fmw",
+  "texto": "Uma destas bandeiras da Jamaica está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-19t7p2i",
+  "texto": "Monte o quebra-cabeça da bandeira da Jamaica! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-19112lt",
+  "texto": "Montou! Essa é a bandeira da Jamaica.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1gctvvs",
+  "texto": "Pinte a bandeira da Jamaica! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-li5j4c",
+  "texto": "Que obra de arte! A bandeira da Jamaica ficou perfeita.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1j31krk",
   "texto": "Isso! A bandeira da Jamaica não tem nenhuma estrela e tem a cor verde.",
   "idioma": "pt"
@@ -8317,6 +8692,21 @@
  {
   "id": "pt-tzk9dp",
   "texto": "Isso! A bandeira da Jamaica não tem um círculo.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1qf4qbf",
+  "texto": "Olhe bem a bandeira da Jamaica. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-a2xjle",
+  "texto": "Três bandeiras da Jamaica estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1hr0gvt",
+  "texto": "Isso! Essa é a bandeira da Jamaica de verdade.",
   "idioma": "pt"
  },
  {
@@ -8650,6 +9040,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1tyhbwq",
+  "texto": "Toque no continente onde fica a França.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1mfjys7",
   "texto": "Qual destes países é vizinho da França? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -8722,6 +9117,21 @@
  {
   "id": "pt-17rytdt",
   "texto": "Três destes países ficam na Europa. Qual deles NÃO fica na Europa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-16ja0n",
+  "texto": "Toque no ponto do mapa onde fica a França.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-9gg5jt",
+  "texto": "Lembre: França fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-8nkv17",
+  "texto": "Isso! Aí fica a França.",
   "idioma": "pt"
  },
  {
@@ -8827,6 +9237,31 @@
  {
   "id": "pt-1f25whv",
   "texto": "Isso! A bandeira da França não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-2sd0wv",
+  "texto": "Uma destas bandeiras da França está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-nefx53",
+  "texto": "Monte o quebra-cabeça da bandeira da França! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-17of0oo",
+  "texto": "Montou! Essa é a bandeira da França.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1ta3309",
+  "texto": "Pinte a bandeira da França! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1788dc9",
+  "texto": "Que obra de arte! A bandeira da França ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -8962,6 +9397,21 @@
  {
   "id": "pt-kddl9m",
   "texto": "Isso! A bandeira da França não tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-127l17m",
+  "texto": "Olhe bem a bandeira da França. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-8aytk9",
+  "texto": "Três bandeiras da França estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-nvgo12",
+  "texto": "Isso! Essa é a bandeira da França de verdade.",
   "idioma": "pt"
  },
  {
@@ -9290,6 +9740,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1765zi9",
+  "texto": "Toque no continente onde fica a Itália.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1whmh1s",
   "texto": "Qual destes países é vizinho da Itália? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -9312,6 +9767,21 @@
  {
   "id": "pt-ofp8zx",
   "texto": "Isso! França também fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-wozwaw",
+  "texto": "Toque no ponto do mapa onde fica a Itália.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-v3ct2w",
+  "texto": "Lembre: Itália fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ujx2ac",
+  "texto": "Isso! Aí fica a Itália.",
   "idioma": "pt"
  },
  {
@@ -9420,6 +9890,31 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1ngke04",
+  "texto": "Uma destas bandeiras da Itália está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-17wd99c",
+  "texto": "Monte o quebra-cabeça da bandeira da Itália! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1qi6a3r",
+  "texto": "Montou! Essa é a bandeira da Itália.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1g4ebca",
+  "texto": "Pinte a bandeira da Itália! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-23foxc",
+  "texto": "Que obra de arte! A bandeira da Itália ficou perfeita.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1ckhzga",
   "texto": "Isso! A bandeira da Itália tem a cor vermelha e não tem nenhuma estrela.",
   "idioma": "pt"
@@ -9512,6 +10007,21 @@
  {
   "id": "pt-waf4bv",
   "texto": "Isso! A bandeira da Itália não tem a cor azul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1m297hx",
+  "texto": "Olhe bem a bandeira da Itália. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1cvqrne",
+  "texto": "Três bandeiras da Itália estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-use6lv",
+  "texto": "Isso! Essa é a bandeira da Itália de verdade.",
   "idioma": "pt"
  },
  {
@@ -9855,6 +10365,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-u6s4le",
+  "texto": "Toque no continente onde fica a Alemanha.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-edtcsv",
   "texto": "Qual destes países é vizinho da Alemanha? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -9872,6 +10387,21 @@
  {
   "id": "pt-snj8yl",
   "texto": "Alemanha fica na Europa. Qual destes países também fica na Europa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1hbgx2j",
+  "texto": "Toque no ponto do mapa onde fica a Alemanha.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-xpl1j1",
+  "texto": "Lembre: Alemanha fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-14rmahz",
+  "texto": "Isso! Aí fica a Alemanha.",
   "idioma": "pt"
  },
  {
@@ -9977,6 +10507,31 @@
  {
   "id": "pt-1wb8qjb",
   "texto": "Isso! A bandeira da Alemanha não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ie8akj",
+  "texto": "Uma destas bandeiras da Alemanha está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1md4nnb",
+  "texto": "Monte o quebra-cabeça da bandeira da Alemanha! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1y2kcuk",
+  "texto": "Montou! Essa é a bandeira da Alemanha.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1o8g5tl",
+  "texto": "Pinte a bandeira da Alemanha! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-47o7tp",
+  "texto": "Que obra de arte! A bandeira da Alemanha ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -10092,6 +10647,21 @@
  {
   "id": "pt-1yyhwda",
   "texto": "Isso! A bandeira da Alemanha não tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1av1ok6",
+  "texto": "Olhe bem a bandeira da Alemanha. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1i3n4k1",
+  "texto": "Três bandeiras da Alemanha estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-4ur89m",
+  "texto": "Isso! Essa é a bandeira da Alemanha de verdade.",
   "idioma": "pt"
  },
  {
@@ -10390,8 +10960,28 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-rzy46v",
+  "texto": "Toque no continente onde fica o Reino Unido.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-kv5uyw",
   "texto": "Reino Unido fica na Europa. Qual destes países também fica na Europa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1in4y8",
+  "texto": "Toque no ponto do mapa onde fica o Reino Unido.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-uwxe6q",
+  "texto": "Lembre: Reino Unido fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-150e1dg",
+  "texto": "Isso! Aí fica o Reino Unido.",
   "idioma": "pt"
  },
  {
@@ -10502,6 +11092,21 @@
  {
   "id": "pt-pbeiw0",
   "texto": "Isso! A bandeira do Reino Unido não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-asd478",
+  "texto": "Uma destas bandeiras do Reino Unido está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1ysx2mi",
+  "texto": "Monte o quebra-cabeça da bandeira do Reino Unido! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-xq41tl",
+  "texto": "Montou! Essa é a bandeira do Reino Unido.",
   "idioma": "pt"
  },
  {
@@ -10657,6 +11262,16 @@
  {
   "id": "pt-h2m7nh",
   "texto": "Isso! A bandeira do Reino Unido não tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1pcaj7q",
+  "texto": "Três bandeiras do Reino Unido estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1oqpypd",
+  "texto": "Isso! Essa é a bandeira do Reino Unido de verdade.",
   "idioma": "pt"
  },
  {
@@ -10905,6 +11520,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-s2moo2",
+  "texto": "Toque no continente onde fica Portugal.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-cfdgo4",
   "texto": "Qual destes países é vizinho de Portugal? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -10917,6 +11537,21 @@
  {
   "id": "pt-2gtv6w",
   "texto": "Portugal fica na Europa. Qual destes países também fica na Europa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-jkz8yn",
+  "texto": "Toque no ponto do mapa onde fica Portugal.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-q58ngs",
+  "texto": "Lembre: Portugal fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1l5hx83",
+  "texto": "Isso! Aí fica Portugal.",
   "idioma": "pt"
  },
  {
@@ -11032,6 +11667,31 @@
  {
   "id": "pt-1e7d1jb",
   "texto": "Isso! A bandeira de Portugal tem a cor vermelha.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-wioyg4",
+  "texto": "Uma destas bandeiras de Portugal está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-eqzyc8",
+  "texto": "Monte o quebra-cabeça da bandeira de Portugal! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1ejczaj",
+  "texto": "Montou! Essa é a bandeira de Portugal.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-8rnyjm",
+  "texto": "Pinte a bandeira de Portugal! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-29sl1c",
+  "texto": "Que obra de arte! A bandeira de Portugal ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -11345,6 +12005,21 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-uh49yh",
+  "texto": "Olhe bem a bandeira de Portugal. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-18i8nw6",
+  "texto": "Três bandeiras de Portugal estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1i2698n",
+  "texto": "Isso! Essa é a bandeira de Portugal de verdade.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1sx3bqs",
   "texto": "Quantas bandeiras da Espanha você está vendo?",
   "idioma": "pt"
@@ -11635,6 +12310,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-d0nswx",
+  "texto": "Toque no continente onde fica a Espanha.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-gkpdiq",
   "texto": "Qual destes países é vizinho da Espanha? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -11652,6 +12332,21 @@
  {
   "id": "pt-1ih9e6c",
   "texto": "Espanha fica na Europa. Qual destes países também fica na Europa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-iwv136",
+  "texto": "Toque no ponto do mapa onde fica a Espanha.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1e70dpm",
+  "texto": "Lembre: Espanha fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1k4x2fq",
+  "texto": "Isso! Aí fica a Espanha.",
   "idioma": "pt"
  },
  {
@@ -11760,6 +12455,31 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-11wph6e",
+  "texto": "Uma destas bandeiras da Espanha está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-cb647s",
+  "texto": "Monte o quebra-cabeça da bandeira da Espanha! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-x4z0kz",
+  "texto": "Montou! Essa é a bandeira da Espanha.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-4t7r5e",
+  "texto": "Pinte a bandeira da Espanha! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1p4fkki",
+  "texto": "Que obra de arte! A bandeira da Espanha ficou perfeita.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-16kcweg",
   "texto": "Isso! A bandeira da Espanha tem a cor vermelha e não tem nenhuma estrela.",
   "idioma": "pt"
@@ -11852,6 +12572,21 @@
  {
   "id": "pt-pcrd2v",
   "texto": "Isso! A bandeira da Espanha não tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-plal41",
+  "texto": "Olhe bem a bandeira da Espanha. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-rkn1eg",
+  "texto": "Três bandeiras da Espanha estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-feziov",
+  "texto": "Isso! Essa é a bandeira da Espanha de verdade.",
   "idioma": "pt"
  },
  {
@@ -12135,6 +12870,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-sm6gkg",
+  "texto": "Toque no continente onde fica a Suíça.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-hras3j",
   "texto": "Qual destes países é vizinho da Suíça? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -12157,6 +12897,21 @@
  {
   "id": "pt-1o2zjvr",
   "texto": "Suíça fica na Europa. Qual destes países também fica na Europa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1wbc1er",
+  "texto": "Toque no ponto do mapa onde fica a Suíça.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-10fr1n9",
+  "texto": "Lembre: Suíça fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1qmgb27",
+  "texto": "Isso! Aí fica a Suíça.",
   "idioma": "pt"
  },
  {
@@ -12257,6 +13012,31 @@
  {
   "id": "pt-cdc7hr",
   "texto": "Isso! A bandeira da Suíça não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1pc6a9n",
+  "texto": "Uma destas bandeiras da Suíça está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1lykip",
+  "texto": "Monte o quebra-cabeça da bandeira da Suíça! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-175kiy",
+  "texto": "Montou! Essa é a bandeira da Suíça.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1daibjr",
+  "texto": "Pinte a bandeira da Suíça! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-d4n2et",
+  "texto": "Que obra de arte! A bandeira da Suíça ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -12372,6 +13152,21 @@
  {
   "id": "pt-a1chzq",
   "texto": "Isso! A bandeira da Suíça não tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-j97daw",
+  "texto": "Olhe bem a bandeira da Suíça. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-dl9hcx",
+  "texto": "Três bandeiras da Suíça estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ippdro",
+  "texto": "Isso! Essa é a bandeira da Suíça de verdade.",
   "idioma": "pt"
  },
  {
@@ -12695,6 +13490,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-16eeuda",
+  "texto": "Toque no continente onde fica a Grécia.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-it32ov",
   "texto": "Qual destes países é vizinho da Grécia? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -12707,6 +13507,21 @@
  {
   "id": "pt-3aqmw9",
   "texto": "Grécia fica na Europa. Qual destes países também fica na Europa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1rw4fc3",
+  "texto": "Toque no ponto do mapa onde fica a Grécia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-zl5zg5",
+  "texto": "Lembre: Grécia fica na Europa.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-mvoh3",
+  "texto": "Isso! Aí fica a Grécia.",
   "idioma": "pt"
  },
  {
@@ -12812,6 +13627,31 @@
  {
   "id": "pt-z03cqc",
   "texto": "Isso! A bandeira da Grécia tem faixas deitadas.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-jiyx2b",
+  "texto": "Uma destas bandeiras da Grécia está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-oahxmr",
+  "texto": "Monte o quebra-cabeça da bandeira da Grécia! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-97uq2g",
+  "texto": "Montou! Essa é a bandeira da Grécia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1347c1h",
+  "texto": "Pinte a bandeira da Grécia! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1glf051",
+  "texto": "Que obra de arte! A bandeira da Grécia ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -13002,6 +13842,21 @@
  {
   "id": "pt-1n7uava",
   "texto": "Isso! A bandeira da Grécia não tem a cor vermelha.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-fh6mky",
+  "texto": "Olhe bem a bandeira da Grécia. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-x464n5",
+  "texto": "Três bandeiras da Grécia estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-154v206",
+  "texto": "Isso! Essa é a bandeira da Grécia de verdade.",
   "idioma": "pt"
  },
  {
@@ -13335,6 +14190,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-p4rq8p",
+  "texto": "Toque no continente onde fica o Egito.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-chd3w2",
   "texto": "Egito fica na África. Qual destes países também fica na África?",
   "idioma": "pt"
@@ -13357,6 +14217,21 @@
  {
   "id": "pt-t42hox",
   "texto": "Três destes países ficam na África. Qual deles NÃO fica na África?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1f9h3mi",
+  "texto": "Toque no ponto do mapa onde fica o Egito.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-lsvtug",
+  "texto": "Lembre: Egito fica na África.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ui58ae",
+  "texto": "Isso! Aí fica o Egito.",
   "idioma": "pt"
  },
  {
@@ -13460,6 +14335,31 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-35qjzq",
+  "texto": "Uma destas bandeiras do Egito está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-qay8js",
+  "texto": "Monte o quebra-cabeça da bandeira do Egito! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ljqpmn",
+  "texto": "Montou! Essa é a bandeira do Egito.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-16ig59u",
+  "texto": "Pinte a bandeira do Egito! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ie4vne",
+  "texto": "Que obra de arte! A bandeira do Egito ficou perfeita.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-le94xi",
   "texto": "Isso! A bandeira do Egito não tem nenhuma estrela e tem a cor vermelha.",
   "idioma": "pt"
@@ -13527,6 +14427,21 @@
  {
   "id": "pt-1c03hej",
   "texto": "Isso! A bandeira do Egito não tem um círculo.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-uyhp9",
+  "texto": "Olhe bem a bandeira do Egito. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-lejpbw",
+  "texto": "Três bandeiras do Egito estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-jq10yj",
+  "texto": "Isso! Essa é a bandeira do Egito de verdade.",
   "idioma": "pt"
  },
  {
@@ -13825,6 +14740,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1m2zwr0",
+  "texto": "Toque no continente onde fica a África do Sul.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1bsmbd7",
   "texto": "África do Sul fica na África. Qual destes países também fica na África?",
   "idioma": "pt"
@@ -13832,6 +14752,21 @@
  {
   "id": "pt-ifj0n2",
   "texto": "Isso! Egito também fica na África.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1j8d2nr",
+  "texto": "Toque no ponto do mapa onde fica a África do Sul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-xp79l",
+  "texto": "Lembre: África do Sul fica na África.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-5xo7rn",
+  "texto": "Isso! Aí fica a África do Sul.",
   "idioma": "pt"
  },
  {
@@ -13942,6 +14877,21 @@
  {
   "id": "pt-browo6",
   "texto": "Isso! A bandeira da África do Sul tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-9z06c7",
+  "texto": "Uma destas bandeiras da África do Sul está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-132o4hx",
+  "texto": "Monte o quebra-cabeça da bandeira da África do Sul! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-wa931e",
+  "texto": "Montou! Essa é a bandeira da África do Sul.",
   "idioma": "pt"
  },
  {
@@ -14072,6 +15022,16 @@
  {
   "id": "pt-1vuqvk",
   "texto": "Isso! A bandeira da África do Sul não tem faixas em pé.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-6x2q1d",
+  "texto": "Três bandeiras da África do Sul estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1onwm7w",
+  "texto": "Isso! Essa é a bandeira da África do Sul de verdade.",
   "idioma": "pt"
  },
  {
@@ -14315,8 +15275,28 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-nu765p",
+  "texto": "Toque no continente onde fica o Quênia.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-oxiov6",
   "texto": "Quênia fica na África. Qual destes países também fica na África?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1iu59g8",
+  "texto": "Toque no ponto do mapa onde fica o Quênia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1fbpv92",
+  "texto": "Lembre: Quênia fica na África.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-v3e4bg",
+  "texto": "Isso! Aí fica o Quênia.",
   "idioma": "pt"
  },
  {
@@ -14422,6 +15402,21 @@
  {
   "id": "pt-5qyhqg",
   "texto": "Isso! A bandeira do Quênia não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-wi2ycs",
+  "texto": "Uma destas bandeiras do Quênia está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-12abjjg",
+  "texto": "Monte o quebra-cabeça da bandeira do Quênia! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1fdqpm7",
+  "texto": "Montou! Essa é a bandeira do Quênia.",
   "idioma": "pt"
  },
  {
@@ -14537,6 +15532,16 @@
  {
   "id": "pt-b512uj",
   "texto": "Isso! A bandeira do Quênia não tem a cor azul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-oabjye",
+  "texto": "Três bandeiras do Quênia estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-12r8k2z",
+  "texto": "Isso! Essa é a bandeira do Quênia de verdade.",
   "idioma": "pt"
  },
  {
@@ -14845,8 +15850,28 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1eqdocg",
+  "texto": "Toque no continente onde fica a Nigéria.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-fm3ppb",
   "texto": "Nigéria fica na África. Qual destes países também fica na África?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-n8z4vz",
+  "texto": "Toque no ponto do mapa onde fica a Nigéria.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1sfb5vl",
+  "texto": "Lembre: Nigéria fica na África.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-6ldywj",
+  "texto": "Isso! Aí fica a Nigéria.",
   "idioma": "pt"
  },
  {
@@ -14952,6 +15977,31 @@
  {
   "id": "pt-6mqi17",
   "texto": "Isso! A bandeira da Nigéria não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-s8pozb",
+  "texto": "Uma destas bandeiras da Nigéria está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1wtxord",
+  "texto": "Monte o quebra-cabeça da bandeira da Nigéria! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-bxlto6",
+  "texto": "Montou! Essa é a bandeira da Nigéria.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1qmh26n",
+  "texto": "Pinte a bandeira da Nigéria! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-s21hpt",
+  "texto": "Que obra de arte! A bandeira da Nigéria ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -15067,6 +16117,21 @@
  {
   "id": "pt-pddf36",
   "texto": "Isso! A bandeira da Nigéria não tem a cor vermelha.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-190tpn8",
+  "texto": "Olhe bem a bandeira da Nigéria. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ecosvl",
+  "texto": "Três bandeiras da Nigéria estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-183e1g0",
+  "texto": "Isso! Essa é a bandeira da Nigéria de verdade.",
   "idioma": "pt"
  },
  {
@@ -15365,6 +16430,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1q3uqy0",
+  "texto": "Toque no continente onde fica o Japão.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-13mpn7l",
   "texto": "Japão fica na Ásia. Qual destes países também fica na Ásia?",
   "idioma": "pt"
@@ -15392,6 +16462,21 @@
  {
   "id": "pt-11ba82h",
   "texto": "Três destes países ficam na Ásia. Qual deles NÃO fica na Ásia?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-173oasr",
+  "texto": "Toque no ponto do mapa onde fica o Japão.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-x85hcz",
+  "texto": "Lembre: Japão fica na Ásia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1o1rlen",
+  "texto": "Isso! Aí fica o Japão.",
   "idioma": "pt"
  },
  {
@@ -15492,6 +16577,31 @@
  {
   "id": "pt-q1mipj",
   "texto": "Isso! A bandeira do Japão não tem nenhuma estrela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-oogmrf",
+  "texto": "Uma destas bandeiras do Japão está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-ce3rsh",
+  "texto": "Monte o quebra-cabeça da bandeira do Japão! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1jxv6iq",
+  "texto": "Montou! Essa é a bandeira do Japão.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1nb97ev",
+  "texto": "Pinte a bandeira do Japão! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-133e3fh",
+  "texto": "Que obra de arte! A bandeira do Japão ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -15607,6 +16717,21 @@
  {
   "id": "pt-s76ubi",
   "texto": "Isso! A bandeira do Japão não tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-l7qskw",
+  "texto": "Olhe bem a bandeira do Japão. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1stx9up",
+  "texto": "Três bandeiras do Japão estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-4y613w",
+  "texto": "Isso! Essa é a bandeira do Japão de verdade.",
   "idioma": "pt"
  },
  {
@@ -15990,6 +17115,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1lp8yy4",
+  "texto": "Toque no continente onde fica a China.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-2ovvzv",
   "texto": "Qual destes países é vizinho da China? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -16012,6 +17142,21 @@
  {
   "id": "pt-1ucntbz",
   "texto": "Isso! Japão também fica na Ásia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-aqicg7",
+  "texto": "Toque no ponto do mapa onde fica a China.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1g4z60p",
+  "texto": "Lembre: China fica na Ásia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1pc8r1v",
+  "texto": "Isso! Aí fica a China.",
   "idioma": "pt"
  },
  {
@@ -16117,6 +17262,31 @@
  {
   "id": "pt-10pbk12",
   "texto": "Isso! A bandeira da China tem estrelas.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-15evjfb",
+  "texto": "Uma destas bandeiras da China está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-10tamed",
+  "texto": "Monte o quebra-cabeça da bandeira da China! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-odxyba",
+  "texto": "Montou! Essa é a bandeira da China.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-fh5c2z",
+  "texto": "Pinte a bandeira da China! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-w5zzeh",
+  "texto": "Que obra de arte! A bandeira da China ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -16247,6 +17417,21 @@
  {
   "id": "pt-4tn22y",
   "texto": "Isso! A bandeira da China não tem a cor azul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-mmo26c",
+  "texto": "Olhe bem a bandeira da China. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-pvtstx",
+  "texto": "Três bandeiras da China estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-164840g",
+  "texto": "Isso! Essa é a bandeira da China de verdade.",
   "idioma": "pt"
  },
  {
@@ -16520,8 +17705,28 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1s9kujr",
+  "texto": "Toque no continente onde fica a Coreia do Sul.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-p93nom",
   "texto": "Coreia do Sul fica na Ásia. Qual destes países também fica na Ásia?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-56rt18",
+  "texto": "Toque no ponto do mapa onde fica a Coreia do Sul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1ucxtcs",
+  "texto": "Lembre: Coreia do Sul fica na Ásia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-10r1nbk",
+  "texto": "Isso! Aí fica a Coreia do Sul.",
   "idioma": "pt"
  },
  {
@@ -16625,6 +17830,31 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1allpso",
+  "texto": "Uma destas bandeiras da Coreia do Sul está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1xji862",
+  "texto": "Monte o quebra-cabeça da bandeira da Coreia do Sul! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1kkf23p",
+  "texto": "Montou! Essa é a bandeira da Coreia do Sul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1sv7img",
+  "texto": "Pinte a bandeira da Coreia do Sul! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1vi3cok",
+  "texto": "Que obra de arte! A bandeira da Coreia do Sul ficou perfeita.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-19b7npy",
   "texto": "Isso! A bandeira da Coreia do Sul tem a cor vermelha e não tem nenhuma estrela.",
   "idioma": "pt"
@@ -16717,6 +17947,21 @@
  {
   "id": "pt-161ao21",
   "texto": "Isso! A bandeira da Coreia do Sul não tem a cor verde.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-13k3s33",
+  "texto": "Olhe bem a bandeira da Coreia do Sul. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-q0tqpq",
+  "texto": "Três bandeiras da Coreia do Sul estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1qskmf1",
+  "texto": "Isso! Essa é a bandeira da Coreia do Sul de verdade.",
   "idioma": "pt"
  },
  {
@@ -17055,6 +18300,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1523qow",
+  "texto": "Toque no continente onde fica a Índia.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1bnpnb7",
   "texto": "Qual destes países é vizinho da Índia? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -17067,6 +18317,21 @@
  {
   "id": "pt-1nhvlev",
   "texto": "Índia fica na Ásia. Qual destes países também fica na Ásia?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-5g366j",
+  "texto": "Toque no ponto do mapa onde fica a Índia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-7bb0ed",
+  "texto": "Lembre: Índia fica na Ásia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-125i93r",
+  "texto": "Isso! Aí fica a Índia.",
   "idioma": "pt"
  },
  {
@@ -17172,6 +18437,31 @@
  {
   "id": "pt-1kvd8ui",
   "texto": "Isso! A bandeira da Índia tem a cor azul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-5b1kdv",
+  "texto": "Uma destas bandeiras da Índia está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-3roa3l",
+  "texto": "Monte o quebra-cabeça da bandeira da Índia! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1u8hhuu",
+  "texto": "Montou! Essa é a bandeira da Índia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-18oinav",
+  "texto": "Pinte a bandeira da Índia! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1nrv3ct",
+  "texto": "Que obra de arte! A bandeira da Índia ficou perfeita.",
   "idioma": "pt"
  },
  {
@@ -17322,6 +18612,21 @@
  {
   "id": "pt-jntz3i",
   "texto": "Isso! A bandeira da Índia não tem a cor vermelha.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1mdwi38",
+  "texto": "Olhe bem a bandeira da Índia. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-rhh2jx",
+  "texto": "Três bandeiras da Índia estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-156dujk",
+  "texto": "Isso! Essa é a bandeira da Índia de verdade.",
   "idioma": "pt"
  },
  {
@@ -17665,6 +18970,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1lb4ui0",
+  "texto": "Toque no continente onde fica a Turquia.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-13tsuzr",
   "texto": "Qual destes países é vizinho da Turquia? Vizinho é quem fica bem do lado, colado na fronteira.",
   "idioma": "pt"
@@ -17677,6 +18987,21 @@
  {
   "id": "pt-14c4ymn",
   "texto": "Turquia fica na Ásia. Qual destes países também fica na Ásia?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-10f4jov",
+  "texto": "Toque no ponto do mapa onde fica a Turquia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1yu7wf5",
+  "texto": "Lembre: Turquia fica na Ásia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-81ii3",
+  "texto": "Isso! Aí fica a Turquia.",
   "idioma": "pt"
  },
  {
@@ -17780,6 +19105,31 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1njpz73",
+  "texto": "Uma destas bandeiras da Turquia está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1i9rfrt",
+  "texto": "Monte o quebra-cabeça da bandeira da Turquia! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-jx125y",
+  "texto": "Montou! Essa é a bandeira da Turquia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1po6icf",
+  "texto": "Pinte a bandeira da Turquia! Toque numa cor e depois na parte da bandeira.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-wxh4x",
+  "texto": "Que obra de arte! A bandeira da Turquia ficou perfeita.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-14tiuwm",
   "texto": "Isso! A bandeira da Turquia tem estrelas e tem a cor vermelha.",
   "idioma": "pt"
@@ -17842,6 +19192,21 @@
  {
   "id": "pt-1fhzcqq",
   "texto": "Isso! A bandeira da Turquia não tem a cor azul.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-brjx6s",
+  "texto": "Olhe bem a bandeira da Turquia. Depois, pinte de memória!",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1rr96jd",
+  "texto": "Três bandeiras da Turquia estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-qvxfgw",
+  "texto": "Isso! Essa é a bandeira da Turquia de verdade.",
   "idioma": "pt"
  },
  {
@@ -18205,6 +19570,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-1x24cj3",
+  "texto": "Toque no continente onde fica a Austrália.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-pj013a",
   "texto": "Austrália fica na Oceania. Qual destes países também fica na Oceania?",
   "idioma": "pt"
@@ -18212,6 +19582,21 @@
  {
   "id": "pt-1tqbhjr",
   "texto": "Isso! Nova Zelândia também fica na Oceania.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1ukzp5c",
+  "texto": "Toque no ponto do mapa onde fica a Austrália.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-7v82e6",
+  "texto": "Lembre: Austrália fica na Oceania.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1e4x9u4",
+  "texto": "Isso! Aí fica a Austrália.",
   "idioma": "pt"
  },
  {
@@ -18312,6 +19697,21 @@
  {
   "id": "pt-1ms2rdz",
   "texto": "Isso! A bandeira da Austrália tem estrelas.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-b7sdb0",
+  "texto": "Uma destas bandeiras da Austrália está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1fqudze",
+  "texto": "Monte o quebra-cabeça da bandeira da Austrália! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-m0g0o1",
+  "texto": "Montou! Essa é a bandeira da Austrália.",
   "idioma": "pt"
  },
  {
@@ -18422,6 +19822,16 @@
  {
   "id": "pt-19ny2sq",
   "texto": "Isso! A bandeira da Austrália não tem a cor amarela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-rpu19a",
+  "texto": "Três bandeiras da Austrália estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1vsh5mx",
+  "texto": "Isso! Essa é a bandeira da Austrália de verdade.",
   "idioma": "pt"
  },
  {
@@ -18765,6 +20175,11 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-4dbayi",
+  "texto": "Toque no continente onde fica a Nova Zelândia.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1wp6zst",
   "texto": "Nova Zelândia fica na Oceania. Qual destes países também fica na Oceania?",
   "idioma": "pt"
@@ -18772,6 +20187,21 @@
  {
   "id": "pt-ocxiuw",
   "texto": "Isso! Austrália também fica na Oceania.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-vy7map",
+  "texto": "Toque no ponto do mapa onde fica a Nova Zelândia.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-11lwsvf",
+  "texto": "Lembre: Nova Zelândia fica na Oceania.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-jd4jel",
+  "texto": "Isso! Aí fica a Nova Zelândia.",
   "idioma": "pt"
  },
  {
@@ -18875,6 +20305,21 @@
   "idioma": "pt"
  },
  {
+  "id": "pt-iky715",
+  "texto": "Uma destas bandeiras da Nova Zelândia está errada. Qual?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-12az8of",
+  "texto": "Monte o quebra-cabeça da bandeira da Nova Zelândia! Toque em duas peças para trocar de lugar.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1v3kaxo",
+  "texto": "Montou! Essa é a bandeira da Nova Zelândia.",
+  "idioma": "pt"
+ },
+ {
   "id": "pt-1xiv3dc",
   "texto": "Isso! A bandeira da Nova Zelândia tem a cor vermelha e tem estrelas.",
   "idioma": "pt"
@@ -18962,6 +20407,16 @@
  {
   "id": "pt-fe4sc7",
   "texto": "Isso! A bandeira da Nova Zelândia não tem a cor amarela.",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-1y7nwvr",
+  "texto": "Três bandeiras da Nova Zelândia estão com erro. Qual é a bandeira certa?",
+  "idioma": "pt"
+ },
+ {
+  "id": "pt-114k4ei",
+  "texto": "Isso! Essa é a bandeira da Nova Zelândia de verdade.",
   "idioma": "pt"
  },
  {

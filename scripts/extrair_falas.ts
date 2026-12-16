@@ -25,7 +25,7 @@ import {
   voandoPara,
 } from '../src/audio/frases'
 import { hashId, nameId, numberId, splitForAudio, type Idioma } from '../src/audio/split'
-import { GENERATORS } from '../src/challenges'
+import { challengeUtterances, GENERATORS } from '../src/challenges'
 import { createRng } from '../src/challenges/random'
 import { NOMES_GRAVADOS } from '../src/config'
 import { CONTINENTS } from '../src/data/continents'
@@ -124,12 +124,9 @@ for (const country of COUNTRIES)
         for (let seed = 1; seed <= SEEDS; seed++) {
           const ch = gen({ country, level: lv, rng: createRng(seed * 7919), all: COUNTRIES })
           if (!ch) continue
-          ch.prompt.forEach(addU)
-          ch.hint.forEach(addU)
-          ch.explain?.forEach(addU)
-          for (const o of ch.options) if (o.say) addU(o.say)
+          challengeUtterances(ch).forEach(addU)
           if (ch.translation) addSentence('pt', ch.translation)
-          if (ch.visual?.read) addSentence('en', ch.visual.read.toLowerCase())
+          if (ch.kind === 'choice' && ch.visual?.read) addSentence('en', ch.visual.read.toLowerCase())
         }
 
 // 5. Números que apareceram nas frases (e 0–100 sempre).

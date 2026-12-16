@@ -9,10 +9,10 @@ export const LEVEL_DOWN_MISSES = 2 // erros seguidos para descer
 export const CHALLENGES_PER_STAGE = 4
 
 /**
- * Países que aparecem liberados no mapa. Na entrega 1, só o Brasil;
- * `null` libera todos os países de countries.ts.
+ * Países liberados no mapa. `null` libera todos os países de countries.ts;
+ * uma lista (ex.: ['br']) deixa só esses abertos.
  */
-export const AVAILABLE_COUNTRIES: string[] | null = ['br']
+export const AVAILABLE_COUNTRIES: string[] | null = null
 
 export function isAvailable(code: string): boolean {
   return AVAILABLE_COUNTRIES === null || AVAILABLE_COUNTRIES.includes(code)

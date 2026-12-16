@@ -1096,3 +1096,171 @@ button {
   width: 100%;
   height: auto;
 }
+
+/* ───────── Ache o erro ───────── */
+.variant-hue {
+  filter: hue-rotate(120deg) saturate(1.2);
+}
+.variant-hue2 {
+  filter: hue-rotate(220deg) saturate(1.2);
+}
+.variant-mirror {
+  transform: scaleX(-1);
+}
+.variant-flip {
+  transform: scaleY(-1);
+}
+.variant-gray {
+  filter: grayscale(1);
+}
+
+/* ───────── Pintar ───────── */
+.paint-look {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+.paint-look-flag {
+  width: min(520px, 80vw);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  animation: pulse-look 1.6s ease-in-out infinite;
+}
+@keyframes pulse-look {
+  50% {
+    transform: scale(1.03);
+  }
+}
+.paint-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.paint-model {
+  width: min(180px, 30vw);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+.paint-canvas {
+  width: min(520px, 86vw);
+  height: auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  touch-action: manipulation;
+}
+.paint-region {
+  cursor: pointer;
+  transition: fill 0.15s, stroke 0.15s;
+}
+.paint-wrong {
+  animation: blink-wrong 0.8s ease-in-out 3;
+}
+@keyframes blink-wrong {
+  50% {
+    opacity: 0.25;
+  }
+}
+.palette {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin: 16px 0 6px;
+}
+.palette-color {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 0 0 2px #cbd5e1, var(--shadow);
+  cursor: pointer;
+  transition: transform 0.12s;
+}
+.palette-selected {
+  transform: scale(1.18);
+  box-shadow: 0 0 0 5px var(--primary), var(--shadow);
+}
+.paint-actions {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+/* ───────── Quebra-cabeça ───────── */
+.puzzle-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.puzzle-ref {
+  width: min(160px, 28vw);
+  border-radius: 8px;
+  opacity: 0.9;
+  box-shadow: var(--shadow);
+}
+.puzzle-board {
+  display: grid;
+  gap: 4px;
+  width: min(520px, 86vw);
+  aspect-ratio: 4 / 3;
+  padding: 4px;
+  background: #cbd5e1;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+.puzzle-solved {
+  gap: 0;
+  padding: 0;
+  transition: gap 0.4s, padding 0.4s;
+}
+.puzzle-piece {
+  border: none;
+  padding: 0;
+  border-radius: 6px;
+  background-repeat: no-repeat;
+  cursor: pointer;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.puzzle-solved .puzzle-piece {
+  border-radius: 0;
+}
+.piece-selected {
+  transform: scale(0.92);
+  box-shadow: 0 0 0 5px var(--primary);
+  z-index: 1;
+}
+.piece-ok {
+  box-shadow: inset 0 0 0 3px rgba(22, 163, 74, 0.8);
+}
+
+/* ───────── Tocar no mapa ───────── */
+.challenge-map {
+  max-height: 58vh;
+}
+.continent-right path {
+  filter: brightness(1.15) drop-shadow(0 0 6px #16a34a);
+}
+.map-dot {
+  cursor: pointer;
+}
+.map-dot-wrong {
+  opacity: 0.6;
+  cursor: default;
+}
+.challenge-map {
+  flex: none;
+  width: min(900px, 94vw);
+  margin: 0 auto;
+}
+.challenge-map .world-map {
+  max-height: 56dvh;
+}
