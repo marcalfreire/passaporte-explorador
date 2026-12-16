@@ -11,7 +11,7 @@ As bandeiras são a motivação; o conteúdo é matemática, inglês, geografia,
   (`public/audio/`, gerados por `npm run falas` + `python scripts/gerar_audios.py` com edge-tts)
   e cai na Web Speech API quando falta gravação.
 - Progresso: sempre via `src/game/progress.ts` → `src/lib/storage.ts`. Nunca acesse `localStorage` direto.
-- Testes: Vitest (`npm test`).
+- Testes: Vitest (`npm test`). PWA: `vite-plugin-pwa` em `vite.config.ts` (vozes em cache `audio`, sob demanda).
 
 ## Regras do produto (não quebrar)
 - Interface em pt-BR; só os desafios de inglês falam inglês (`en()`).
@@ -35,6 +35,10 @@ As bandeiras são a motivação; o conteúdo é matemática, inglês, geografia,
   Retorne `null` quando o país não tiver o dado necessário; não invente.
   Use sempre o `rng` recebido (determinismo nos testes), nunca `Math.random` dentro de geradores.
 - Cada desafio precisa ter exatamente uma resposta correta entre as opções.
+- Tipos de desafio (`kind`): `choice` (opções), `paint`, `puzzle` e `map`. Cada tipo tem um componente em
+  `src/components/challenges/`, ligado em `ChallengeView.tsx`, e usa `useFeedback` + `ChallengeShell`
+  (acerto, erro, narração e botão "Próximo" iguais em todos).
+- `src/data/countries.test.ts` valida os dados (bandeiras do flag-icons, vizinhos de mão dupla, cores).
 
 ## Estilo de código
 - Componentes em `src/components`, telas em `src/screens`, lógica pura em `src/game` e `src/challenges`.
