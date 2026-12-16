@@ -7,12 +7,38 @@ no passaporte e a bandeira na coleção.
 Funciona no navegador, sem servidor, sem anúncios e sem coletar dados. O progresso fica salvo
 no próprio aparelho.
 
-**Jogar:** https://marcalfreire.github.io/passaporte-explorador/
+**Jogar:** https://passaporte-explorador.vercel.app (cópia também em
+https://marcalfreire.github.io/passaporte-explorador/)
 
-No tablet, abra o link no Chrome e use **⋮ → Adicionar à tela inicial** (ou "Instalar app"):
-o jogo abre como um aplicativo, em tela cheia. Depois da primeira visita, o jogo e as bandeiras
-funcionam sem internet. Para as vozes também funcionarem offline, abra a **Área dos Pais →
-Jogar sem internet → Baixar vozes** (uns 95 MB, use o Wi-Fi).
+Na primeira abertura com internet, o jogo se guarda inteiro no aparelho, vozes incluídas
+(uns 100 MB; use o Wi-Fi e deixe aberto alguns minutos). Depois funciona 100% offline. A Área
+dos Pais mostra "✅ Pronto para jogar sem internet" quando terminar.
+
+### Instalar no tablet
+
+**Android (Chrome):** abra o link → menu **⋮** → **Instalar app** (ou **Adicionar à tela
+inicial**) → **Instalar**. O ícone "Passaporte" aparece na tela inicial e abre em tela cheia,
+deitado.
+
+**iPad (Safari):** abra o link no **Safari** (não no Chrome) → botão **Compartilhar** (quadrado
+com seta) → **Adicionar à Tela de Início** → **Adicionar**. Abra sempre pelo ícone.
+
+## Privacidade
+
+- Nenhum dado sai do aparelho: o progresso (jogadores, países, carimbos, pontos, níveis) fica
+  no `localStorage` do próprio tablet.
+- Sem anúncios, sem rastreadores, sem login, sem chat e sem links externos.
+- O servidor envia uma Content-Security-Policy (`vercel.json`) que só permite carregar e
+  conectar no próprio site: mesmo que alguém adicionasse um script externo, o navegador bloquearia.
+- Apagar os dados: Área dos Pais → Zerar progresso / Apagar jogador (ou apagar os dados do site
+  no navegador).
+
+### Publicar de novo na Vercel
+
+O plano gratuito da Vercel aceita no máximo 5.000 arquivos enviados por dia pela CLI, e o jogo
+tem uns 4.400 (quase todos MP3). Por isso a publicação é feita a partir do GitHub: faça push na
+`main` e crie a publicação no painel da Vercel (Deployments → Create Deployment → branch `main`),
+ou conecte o repositório em Settings → Git para publicar sozinho a cada push.
 
 ## Telas
 
@@ -21,7 +47,7 @@ Jogar sem internet → Baixar vozes** (uns 95 MB, use o Wi-Fi).
 - **Minha Coleção**: as bandeiras conquistadas; as que faltam aparecem em sombra, sem cor.
 - **Passaporte**: um carimbo por país, com a data.
 - **Área dos Pais** (conta de multiplicação): voz, acertos e erros por matéria, nível, países,
-  tempo jogado, zerar progresso, apagar jogador e baixar as vozes.
+  pontos, tempo jogado, zerar progresso, apagar jogador e se o jogo já está pronto offline.
 
 ## Desafios
 
