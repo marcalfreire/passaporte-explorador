@@ -1,8 +1,9 @@
+import { boasVindas, FRASES, parabens, sabiaQue } from '../audio/frases'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { generateChallenge, planStage } from '../challenges'
 import { createRng } from '../challenges/random'
 import type { Challenge } from '../challenges/types'
-import { capitalize, named, toCountry } from '../challenges/util'
+import { capitalize, named } from '../challenges/util'
 import { ChoiceChallengeView } from '../components/challenges/ChoiceChallengeView'
 import { Flag } from '../components/Flag'
 import { SpeakButton } from '../components/SpeakButton'
@@ -41,10 +42,7 @@ export function CountryStage({ code }: { code: string }) {
     setChallenge(ch)
   }
 
-  const welcome = [
-    pt(`${g(player, 'Bem-vindo', 'Bem-vinda')} ${toCountry(country)}, ${name}!`),
-    pt(`Para ganhar o carimbo, você vai fazer ${subjects.length} desafios.`),
-  ]
+  const welcome = boasVindas(country, player?.gender ?? 'o', name, subjects.length).map((t) => pt(t))
 
   useEffect(() => {
     speak(welcome)
@@ -66,9 +64,9 @@ export function CountryStage({ code }: { code: string }) {
       setPhase('stamp')
       celebrate(true)
       speak([
-        pt(`Parabéns, ${name}! Você ganhou o carimbo ${country.of}!`),
-        pt('E a bandeira entrou na sua coleção.'),
-        pt(`Sabia que... ${country.flag.fact}`),
+        pt(parabens(country, name)),
+        pt(FRASES.bandeiraColecao),
+        pt(sabiaQue(country)),
       ])
     }
   }
@@ -141,7 +139,7 @@ export function CountryStage({ code }: { code: string }) {
             <span className="stamp-date">{progress.stampDates[code] ? new Date(progress.stampDates[code]).toLocaleDateString('pt-BR') : ''}</span>
           </div>
           <div className="prompt-row">
-            <SpeakButton say={[pt(`Sabia que... ${country.flag.fact}`)]} />
+            <SpeakButton say={[pt(sabiaQue(country))]} />
             <p className="fact">💡 {country.flag.fact}</p>
           </div>
           <button type="button" className="big-btn play-btn" onClick={backToMap}>

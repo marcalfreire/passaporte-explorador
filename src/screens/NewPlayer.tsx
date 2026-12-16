@@ -1,3 +1,4 @@
+import { FRASES, passaporteCriado } from '../audio/frases'
 import { useEffect, useState } from 'react'
 import { SpeakButton } from '../components/SpeakButton'
 import { TopBar } from '../components/TopBar'
@@ -7,9 +8,9 @@ import { AVATARS } from '../game/players'
 import { pt, speak } from '../lib/speech'
 
 const LEVELS: { level: Level; icon: string; label: string; say: string }[] = [
-  { level: 1, icon: '🌱', label: 'Começando', say: 'Começando: contas até 20 e as primeiras palavras em inglês.' },
-  { level: 2, icon: '🚀', label: 'Craque', say: 'Craque: contas até 50, números e animais em inglês.' },
-  { level: 3, icon: '🏆', label: 'Desafio máximo', say: 'Desafio máximo: multiplicação, divisão, capitais e frases em inglês.' },
+  { level: 1, icon: '🌱', label: 'Começando', say: FRASES.nivel1 },
+  { level: 2, icon: '🚀', label: 'Craque', say: FRASES.nivel2 },
+  { level: 3, icon: '🏆', label: 'Desafio máximo', say: FRASES.nivel3 },
 ]
 
 export function NewPlayer() {
@@ -19,7 +20,7 @@ export function NewPlayer() {
   const [gender, setGender] = useState<'o' | 'a'>('o')
   const [level, setLevel] = useState<Level>(2)
 
-  const intro = pt('Vamos criar o seu passaporte! Escreva o seu nome e escolha um bichinho.')
+  const intro = pt(FRASES.novoJogador)
   useEffect(() => {
     speak(intro)
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -112,7 +113,7 @@ export function NewPlayer() {
         className="big-btn play-btn"
         disabled={!valid}
         onClick={() => {
-          speak(pt(`Passaporte criado! Boa viagem, ${name.trim()}!`))
+          speak(pt(passaporteCriado(name.trim())))
           createPlayer(name, avatar, level, gender)
         }}
       >

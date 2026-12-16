@@ -11,9 +11,42 @@ no próprio aparelho.
 
 - Ao abrir, o jogo pergunta **quem vai jogar**. Cada jogador tem nome, bichinho, nível inicial
   e o próprio progresso.
-- A **Área dos Pais** (⚙️, protegida por uma conta de multiplicação) tem o seletor de voz com
-  botão de teste, velocidade e jeito de falar, além de um passo a passo para instalar vozes
-  mais naturais no Android.
+- A **Área dos Pais** (⚙️, protegida por uma conta de multiplicação) escolhe entre a voz
+  gravada e a voz do aparelho, e ajusta a velocidade.
+
+## Narração gravada (edge-tts)
+
+O jogo abre numa tela com o botão **Começar**: tablets só liberam o som depois de um toque.
+Toda fala toca um MP3 gravado com vozes neurais (pt-BR-FranciscaNeural e en-US-AnaNeural,
+`rate -10%`). Se faltar algum MP3, aquela frase usa a voz do navegador. Quando o jogo fala
+em inglês, a frase aparece escrita numa legenda embaixo da tela.
+
+- `public/audio/falas.json`: lista de todas as falas (`id`, `texto`, `idioma`). Fica em
+  `public/` porque o Vite só publica o que está lá.
+- `public/audio/pt/*.mp3` e `public/audio/en/*.mp3`: um arquivo por fala.
+- Frases com números ou com o nome do jogador são montadas com pedaços
+  ("Você tinha" + 23 + "bandeirinhas"). Os números de 0 a 100 têm MP3 próprio.
+- Só os nomes de `NOMES_GRAVADOS` (`src/config.ts`) são gravados. Para outros nomes,
+  a voz gravada pula o nome, que continua escrito na tela.
+- No código, `speak(pt('...'))` encontra o MP3 pelo texto e `tocarFala(id)` toca pelo id.
+
+Depois de adicionar países, desafios, frases ou nomes:
+
+```bash
+npm run falas
+```
+
+```bash
+pip install edge-tts
+```
+
+```bash
+python scripts/gerar_audios.py
+```
+
+O script só grava os MP3 que ainda não existem (use `--limpar` para apagar os que saíram da
+lista e `--forcar` para gravar tudo de novo). Rode `npm test`: um teste avisa se alguma frase
+ficou sem gravação.
 
 ## Rodar
 

@@ -1,3 +1,4 @@
+import { FRASES, oi } from '../audio/frases'
 import { useEffect } from 'react'
 import { GAME_TITLE } from '../config'
 import { Plane } from '../components/Plane'
@@ -7,7 +8,7 @@ import { pt, speak } from '../lib/speech'
 
 export function PlayerSelect() {
   const { players, selectPlayer, go } = useGame()
-  const ask = pt('Quem vai jogar agora? Toque no seu nome!')
+  const ask = pt(FRASES.quemJoga)
 
   useEffect(() => {
     speak(ask)
@@ -41,7 +42,7 @@ export function PlayerSelect() {
             type="button"
             className="player-card"
             onClick={() => {
-              speak(pt(`Oi, ${p.name}!`))
+              speak(pt(oi(p.name)))
               selectPlayer(p.id)
             }}
           >

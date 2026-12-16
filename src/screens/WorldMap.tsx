@@ -1,6 +1,8 @@
+import { continenteAberto, FRASES, paisBloqueado, voandoPara } from '../audio/frases'
 import { useState } from 'react'
 import { isAvailable } from '../config'
 import { Plane } from '../components/Plane'
+import { SpeakButton } from '../components/SpeakButton'
 import { TopBar } from '../components/TopBar'
 import {
   CONTINENTS,
@@ -41,18 +43,18 @@ export function WorldMap({ continent }: { continent?: Continent }) {
   const openContinent = (id: Continent) => {
     const c = CONTINENT_BY_ID[id]
     const total = COUNTRIES.filter((x) => x.continent === id).length
-    speak(pt(`${c.name.pt}! Aqui tem ${total} países para visitar.`))
+    speak(pt(continenteAberto(c.name.pt, total)))
     go({ name: 'map', continent: id })
   }
 
   const travel = (c: Country) => {
     if (flyingTo) return
     if (!isAvailable(c.code)) {
-      speak(pt(`${c.name.pt} ainda está chegando. Logo, logo você vai poder visitar!`))
+      speak(pt(paisBloqueado(c)))
       return
     }
     setFlyingTo(c)
-    speak(pt(`Voando para ${c.name.pt}!`))
+    speak(pt(voandoPara(c)))
     setTimeout(() => {
       setLastCountry(c.code)
       go({ name: 'stage', country: c.code })
@@ -68,8 +70,9 @@ export function WorldMap({ continent }: { continent?: Continent }) {
       <TopBar
         onBack={() => go(continent ? { name: 'map' } : { name: 'home' })}
         title={info ? info.name.pt : 'Mapa-múndi'}
+        right={<SpeakButton say={[pt(info ? FRASES.toqueBandeira : FRASES.toqueContinente)]} />}
       />
-      <p className="map-tip">{info ? 'Toque numa bandeira para voar até lá!' : 'Toque num continente!'}</p>
+      <p className="map-tip">{info ? FRASES.toqueBandeira : FRASES.toqueContinente}</p>
 
       <div className="map-wrap">
         <svg className="world-map" viewBox={viewBox} preserveAspectRatio="xMidYMid meet" role="img" aria-label="Mapa">

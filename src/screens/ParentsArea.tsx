@@ -1,3 +1,4 @@
+import { FRASES } from '../audio/frases'
 import { useEffect, useState } from 'react'
 import { ParentGate } from '../components/ParentGate'
 import { TopBar } from '../components/TopBar'
@@ -17,6 +18,11 @@ const SPEEDS = [
   { label: '🐢 Devagar', value: 0.85 },
   { label: '🙂 Normal', value: 1 },
   { label: '🐇 Rápido', value: 1.15 },
+]
+
+const NARRATION = [
+  { label: '🎙️ Voz gravada', value: 1 },
+  { label: '📱 Voz do aparelho', value: 0 },
 ]
 
 const PITCHES = [
@@ -44,15 +50,28 @@ export function ParentsArea({ back }: { back?: Screen }) {
 
       <section className="panel">
         <h2>🔊 Voz da narração</h2>
-        <VoicePicker lang="pt-BR" label="Voz em português" sample="Olá! Eu sou a voz do Passaporte. Vamos viajar pelo mundo?" />
-        <VoicePicker lang="en-US" label="Voz em inglês" sample="Hello! Let's travel around the world. Find the color blue!" />
+        <SettingButtons
+          title="Narração"
+          options={NARRATION}
+          current={getVoiceSettings().narration === 'device' ? 0 : 1}
+          onPick={(v) => {
+            setVoiceSettings({ narration: v ? 'recorded' : 'device' })
+            speak(pt(FRASES.testeVozPt))
+          }}
+        />
+        <p className="field-help">
+          A voz gravada (Francisca e Ana) funciona igual em qualquer aparelho. As opções abaixo valem para a voz do
+          aparelho, que é usada quando falta alguma gravação. A velocidade vale para as duas.
+        </p>
+        <VoicePicker lang="pt-BR" label="Voz em português" sample={FRASES.testeVozPt} />
+        <VoicePicker lang="en-US" label="Voz em inglês" sample={FRASES.testeVozEn} />
         <SettingButtons
           title="Velocidade"
           options={SPEEDS}
           current={getVoiceSettings().rate}
           onPick={(rate) => {
             setVoiceSettings({ rate })
-            speak(pt('Assim está bom?'))
+            speak(pt(FRASES.testeVelocidade))
           }}
         />
         <SettingButtons
@@ -61,7 +80,7 @@ export function ParentsArea({ back }: { back?: Screen }) {
           current={getVoiceSettings().pitch}
           onPick={(pitch) => {
             setVoiceSettings({ pitch })
-            speak(pt('Uhuu! Muito bem!'))
+            speak(pt(FRASES.testeAnimacao))
           }}
         />
         <details className="tips">

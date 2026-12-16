@@ -7,7 +7,9 @@ As bandeiras são a motivação; o conteúdo é matemática, inglês, geografia,
 - Vite + React + TypeScript, sem backend e sem router (a tela atual é estado em `GameContext`).
 - Bandeiras: SVGs do pacote `flag-icons`, importados um a um em `src/data/flagAssets.ts`.
   **Nunca use emoji de bandeira** (não aparecem no Windows).
-- Narração: Web Speech API via `src/lib/speech.ts` (`speak`, `pt()`, `en()`).
+- Narração: `src/lib/speech.ts` (`speak`, `pt()`, `en()`, `tocarFala(id)`). Toca MP3 gravados
+  (`public/audio/`, gerados por `npm run falas` + `python scripts/gerar_audios.py` com edge-tts)
+  e cai na Web Speech API quando falta gravação.
 - Progresso: sempre via `src/game/progress.ts` → `src/lib/storage.ts`. Nunca acesse `localStorage` direto.
 - Testes: Vitest (`npm test`).
 
@@ -20,7 +22,10 @@ As bandeiras são a motivação; o conteúdo é matemática, inglês, geografia,
 - Vários jogadores por aparelho (`src/game/players.ts`), cada um com seu progresso (`progress:<id>`).
   Nas falas, use o nome do jogador atual (`usePlayerName()`) e `g(player, 'o', 'a')` para concordância.
 - Inglês é sempre **falado e escrito**: `text` traz a frase completa, opções têm `word`, e há `translation`.
-- A voz é a do aparelho (Web Speech API); `voiceScore` escolhe a mais natural e os pais podem trocar.
+- Frases fixas das telas ficam em `src/audio/frases.ts` (o extrator usa as mesmas funções).
+  Ao mudar qualquer texto falado, rode `npm run falas` e `python scripts/gerar_audios.py`;
+  `src/audio/falas.test.ts` falha se faltar alguma frase em falas.json ou algum MP3.
+- Inglês falado aparece também como legenda (`Caption`).
 
 ## Dados primeiro
 - `src/data/countries.ts` é a fonte única de verdade. Desafios são **gerados** a partir dos dados.

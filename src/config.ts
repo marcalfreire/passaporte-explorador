@@ -17,3 +17,10 @@ export const AVAILABLE_COUNTRIES: string[] | null = ['br']
 export function isAvailable(code: string): boolean {
   return AVAILABLE_COUNTRIES === null || AVAILABLE_COUNTRIES.includes(code)
 }
+
+/**
+ * Nomes de jogadores que têm MP3 gravado ("Muito bem, Rique!").
+ * Para outros nomes, a narração gravada pula o nome. Depois de mudar, rode
+ * `npm run falas` e `python scripts/gerar_audios.py`.
+ */
+export const NOMES_GRAVADOS: readonly string[] = ['Rique']

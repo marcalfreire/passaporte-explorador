@@ -1,3 +1,4 @@
+import { FRASES, saudacao } from '../audio/frases'
 import { Plane } from '../components/Plane'
 import { SpeakButton } from '../components/SpeakButton'
 import { COUNTRIES } from '../data/countries'
@@ -9,11 +10,7 @@ export function Home() {
   const { go, progress, player } = useGame()
   if (!player) return null
   const n = progress.completed.length
-  const greeting = pt(
-    n
-      ? `Oi, ${player.name}! Você já tem ${n} ${n === 1 ? 'carimbo' : 'carimbos'} no passaporte. ${g(player, 'Pronto', 'Pronta')} para a próxima viagem?`
-      : `Oi, ${player.name}! ${g(player, 'Pronto', 'Pronta')} para viajar pelo mundo e colecionar bandeiras?`,
-  )
+  const greeting = pt(saudacao(player.name, player.gender, n))
 
   return (
     <main className="screen home">
@@ -44,7 +41,7 @@ export function Home() {
         type="button"
         className="big-btn play-btn"
         onClick={() => {
-          speak(pt('Escolha um continente no mapa!'))
+          speak(pt(FRASES.escolhaContinente))
           go({ name: 'map' })
         }}
       >
